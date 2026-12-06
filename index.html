@@ -59,7 +59,7 @@
 
         .luxury-grid {
             background-size: 64px 64px;
-            background-image: 
+            background-image:
                 linear-gradient(to right, rgba(212, 175, 55, 0.04) 1px, transparent 1px),
                 linear-gradient(to bottom, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
         }
@@ -224,7 +224,7 @@
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
 
-                        <a href="https://wa.me/212774146934?text=Bonjour%20Ahmed%20EL%20Services%2C%20je%20souhaite%20%C3%A9changer%20au%20sujet%20d'un%20accompagnement%20en%20gestion%20de%20tr%C3%A9sorerie." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 bg-white/[0.04] hover:bg-white/[0.08] text-white border border-white/15 font-medium rounded-lg text-sm transition">
+                        <a href="https://wa.me/212774146934?text=Bonjour%20Ahmed%20EL%20Services%2C%20je%20souhaite%20%C3%A9changer%20au%20sujet%20d'un%20accompagnement%20en%20gestion%20de%20tr%C3%A9sorerie." data-wa-phone="212774146934" data-wa-text="Bonjour Ahmed EL Services, je souhaite échanger au sujet d'un accompagnement en gestion de trésorerie." target="_blank" rel="noopener noreferrer" class="whatsapp-smart-link inline-flex items-center justify-center gap-2.5 px-7 py-4 bg-white/[0.04] hover:bg-white/[0.08] text-white border border-white/15 font-medium rounded-lg text-sm transition">
                             <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
                             <span data-i18n="ctaWhatsapp">Ligne directe WhatsApp</span>
                         </a>
@@ -648,7 +648,6 @@
                                 Grâce à une méthodologie 100 % digitale et confidentielle, vous bénéficiez d'une visibilité claire et fiable sur votre trésorerie future pour arbitrer vos décisions en toute sérénité.
                             </p>
                         </div>
-
                         <div class="mt-9 pt-7 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
                             <div>
                                 <p data-i18n="basedInLabel" class="text-[11px] uppercase tracking-widest text-slate-400">Siège & Opérations</p>
@@ -740,7 +739,7 @@
                             </button>
                         </div>
 
-                        <a href="https://wa.me/212774146934?text=Bonjour%20Ahmed%20EL%20Services%2C%20je%20souhaite%20%C3%A9changer%20au%20sujet%20d'un%20accompagnement%20en%20gestion%20de%20tr%C3%A9sorerie." target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 hover:bg-emerald-500/20 transition">
+                        <a href="https://wa.me/212774146934?text=Bonjour%20Ahmed%20EL%20Services%2C%20je%20souhaite%20%C3%A9changer%20au%20sujet%20d'un%20accompagnement%20en%20gestion%20de%20tr%C3%A9sorerie." data-wa-phone="212774146934" data-wa-text="Bonjour Ahmed EL Services, je souhaite échanger au sujet d'un accompagnement en gestion de trésorerie." target="_blank" rel="noopener noreferrer" class="whatsapp-smart-link flex items-center gap-4 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 hover:bg-emerald-500/20 transition">
                             <div class="w-11 h-11 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
                                 <i data-lucide="message-circle" class="w-5 h-5"></i>
                             </div>
@@ -816,7 +815,6 @@
                         </button>
 
                         <p id="formFeedback" class="hidden text-center text-sm font-medium pt-2"></p>
-
                         <p data-i18n="formPrivacy" class="text-xs text-slate-500 text-center">
                             Vos informations restent strictement confidentielles et ne sont jamais partagées.
                         </p>
@@ -1283,6 +1281,56 @@
         let currentLang = localStorage.getItem('azmo_lang') || 'fr';
         let currentCurrency = 'MAD';
 
+        function isMobileDevice() {
+            return /Android|iPhone|iPad|iPod|IEMobile|Opera Mini/i.test(navigator.userAgent)
+                || (window.matchMedia && window.matchMedia('(max-width: 768px)').matches && 'ontouchstart' in window);
+        }
+
+        function getWhatsappHref(phone, text) {
+            const cleanPhone = String(phone || '212774146934').replace(/\D/g, '');
+            const encodedText = encodeURIComponent(text || '');
+            if (isMobileDevice()) {
+                return `whatsapp://send?phone=${cleanPhone}&text=${encodedText}`;
+            }
+            return `https://wa.me/${cleanPhone}?text=${encodedText}`;
+        }
+
+        function refreshWhatsappLinks() {
+            document.querySelectorAll('.whatsapp-smart-link').forEach((link) => {
+                const phone = link.getAttribute('data-wa-phone') || '212774146934';
+                const text = link.getAttribute('data-wa-text') || '';
+                const targetUrl = getWhatsappHref(phone, text);
+                link.setAttribute('href', targetUrl);
+
+                if (targetUrl.startsWith('whatsapp://')) {
+                    link.removeAttribute('target');
+                    link.removeAttribute('rel');
+                } else {
+                    link.setAttribute('target', '_blank');
+                    link.setAttribute('rel', 'noopener noreferrer');
+                }
+            });
+        }
+
+        document.addEventListener('click', (e) => {
+            const waLink = e.target.closest('.whatsapp-smart-link');
+            if (!waLink) return;
+            const phone = waLink.getAttribute('data-wa-phone') || '212774146934';
+            const text = waLink.getAttribute('data-wa-text') || '';
+            const appUrl = `whatsapp://send?phone=${String(phone).replace(/\D/g, '')}&text=${encodeURIComponent(text)}`;
+            const webUrl = `https://wa.me/${String(phone).replace(/\D/g, '')}?text=${encodeURIComponent(text)}`;
+
+            if (isMobileDevice()) {
+                e.preventDefault();
+                window.location.href = appUrl;
+                setTimeout(() => {
+                    if (!document.hidden) {
+                        window.open(webUrl, '_blank', 'noopener,noreferrer');
+                    }
+                }, 1200);
+            }
+        });
+
         function formatMoney(amount, currency) {
             const formatted = Math.round(amount).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
             if (currency === 'EUR') return `${formatted} €`;
@@ -1295,7 +1343,6 @@
             const days = Number(document.getElementById('daysRange').value);
             const dict = translations[currentLang] || translations.fr;
             const unlocked = (ca * days) / 365;
-
             document.getElementById('caValue').textContent = formatMoney(ca, currentCurrency);
             document.getElementById('daysValue').textContent = `${days} ${dict.daysUnit}`;
             document.getElementById('cashUnlocked').textContent = formatMoney(unlocked, currentCurrency);
@@ -1305,7 +1352,6 @@
             const dict = translations[lang] || translations.fr;
             currentLang = translations[lang] ? lang : 'fr';
             localStorage.setItem('azmo_lang', currentLang);
-
             document.documentElement.lang = dict.langAttr;
             document.documentElement.dir = dict.dir;
             document.title = dict.pageTitle;
@@ -1335,6 +1381,7 @@
             });
 
             updateSimulator();
+            refreshWhatsappLinks();
             lucide.createIcons();
         }
 
@@ -1434,7 +1481,6 @@
             const dict = translations[currentLang] || translations.fr;
             const submitBtn = document.getElementById('submitBtn');
             const feedback = document.getElementById('formFeedback');
-
             submitBtn.disabled = true;
             submitBtn.textContent = dict.formSending;
             feedback.classList.add('hidden');
