@@ -6,7 +6,7 @@
     <title>Ahmed EL Services | Conseil Privé & Direction de Trésorerie</title>
     <meta name="description" content="Ahmed EL Services — Cabinet de conseil en gestion de trésorerie, optimisation du BFR, cash-flow et ingénierie bancaire. 12 ans d'expérience au service des dirigeants et PME.">
 
-    <!-- Logo de l'onglet (Favicon SVG haute netteté inspiré de votre emblème AZMO) -->
+    <!-- Favicon SVG haute netteté AZMO -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080E1E'/%3E%3Cpath d='M32 8L49 14V29C49 41 41.5 50 32 54C22.5 50 15 41 15 29V14L32 8Z' fill='none' stroke='%23D4AF37' stroke-width='3.5'/%3E%3Cpath d='M23 40L30 22H34L41 40H36.5L35 35.5H29L27.5 40H23ZM30.2 31.8H33.8L32 26.2L30.2 31.8Z' fill='%23F9FAFB'/%3E%3Cpath d='M18 39L28 31L33 35L46 21' fill='none' stroke='%23D4AF37' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M39 20H47V28' fill='none' stroke='%23D4AF37' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 
     <!-- Polices Prestige : Cormorant Garamond + Plus Jakarta Sans + Cairo & Amiri -->
@@ -50,6 +50,11 @@
     </script>
 
     <style>
+        html, body {
+            overflow-x: hidden;
+            max-width: 100%;
+        }
+
         html[dir="rtl"] body {
             font-family: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif;
         }
@@ -60,34 +65,36 @@
         .luxury-grid {
             background-size: 64px 64px;
             background-image:
-                linear-gradient(to right, rgba(212, 175, 55, 0.04) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+                linear-gradient(to right, rgba(212, 175, 55, 0.045) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(212, 175, 55, 0.045) 1px, transparent 1px);
         }
 
         .gold-glow {
-            box-shadow: 0 0 60px -15px rgba(212, 175, 55, 0.22);
+            box-shadow: 0 0 65px -15px rgba(212, 175, 55, 0.25);
         }
 
         .glass-panel {
-            background: rgba(13, 21, 43, 0.72);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(212, 175, 55, 0.18);
+            background: rgba(13, 21, 43, 0.78);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(212, 175, 55, 0.22);
         }
 
         .luxury-card {
-            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.35s ease;
         }
-        .luxury-card:hover {
-            transform: translateY(-6px);
-            border-color: rgba(212, 175, 55, 0.5);
-            box-shadow: 0 25px 50px -12px rgba(4, 7, 17, 0.15);
+        @media (hover: hover) {
+            .luxury-card:hover {
+                transform: translateY(-6px);
+                border-color: rgba(212, 175, 55, 0.55);
+                box-shadow: 0 25px 50px -12px rgba(4, 7, 17, 0.16);
+            }
         }
 
         .reveal {
             opacity: 0;
-            transform: translateY(24px);
-            transition: opacity 0.75s ease, transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+            transform: translateY(22px);
+            transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
         }
         .reveal.is-visible {
             opacity: 1;
@@ -96,23 +103,39 @@
 
         input[type=range] {
             -webkit-appearance: none;
+            appearance: none;
             background: transparent;
+            touch-action: pan-y;
         }
         input[type=range]::-webkit-slider-runnable-track {
             height: 6px;
             border-radius: 999px;
-            background: rgba(255, 255, 255, 0.12);
+            background: rgba(255, 255, 255, 0.14);
         }
         input[type=range]::-webkit-slider-thumb {
             -webkit-appearance: none;
+            appearance: none;
+            height: 22px;
+            width: 22px;
+            border-radius: 50%;
+            background: #D4AF37;
+            border: 3px solid #040711;
+            margin-top: -8px;
+            cursor: pointer;
+            box-shadow: 0 0 14px rgba(212, 175, 55, 0.65);
+        }
+        input[type=range]::-moz-range-track {
+            height: 6px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.14);
+        }
+        input[type=range]::-moz-range-thumb {
             height: 20px;
             width: 20px;
             border-radius: 50%;
             background: #D4AF37;
             border: 3px solid #040711;
-            margin-top: -7px;
             cursor: pointer;
-            box-shadow: 0 0 12px rgba(212, 175, 55, 0.6);
         }
 
         details > summary { list-style: none; }
@@ -125,51 +148,52 @@
         }
     </style>
 </head>
-<body class="bg-pearl text-slate-800 font-sans antialiased selection:bg-gold-400 selection:text-obsidian-950">
+<body class="bg-pearl text-slate-800 font-sans antialiased selection:bg-gold-400 selection:text-obsidian-950 pb-20 md:pb-0">
 
     <!-- Barre de progression dorée -->
     <div id="scrollProgress" class="fixed top-0 left-0 h-[2px] bg-gradient-to-r from-gold-600 via-gold-400 to-gold-200 z-[60] w-0"></div>
 
-    <!-- HEADER HAUTE PRÉCISION -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-obsidian-950/90 backdrop-blur-xl border-b border-gold-400/15">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20 gap-3">
-                <!-- Identité Ahmed EL Services -->
-                <a href="#" class="flex items-center gap-3.5 group shrink-0">
-                    <div dir="ltr" class="relative h-11 px-3.5 rounded-lg border border-gold-400/50 bg-obsidian-900 inline-flex items-center justify-center group-hover:border-gold-300 transition shrink-0">
-                        <div class="absolute inset-0 bg-gradient-to-tr from-gold-400/10 to-transparent rounded-lg"></div>
-                        <span class="font-serif text-gold-400 font-bold text-sm sm:text-base tracking-[0.18em] leading-none">AZMO</span>
+    <!-- HEADER RESPONSIVE MOBILE & LAPTOP -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-obsidian-950/92 backdrop-blur-xl border-b border-gold-400/15">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-2">
+                <!-- Logo & Identité -->
+                <a href="#" class="flex items-center gap-2.5 sm:gap-3.5 group min-w-0">
+                    <div dir="ltr" class="relative h-9 sm:h-11 px-2.5 sm:px-3.5 rounded-lg border border-gold-400/50 bg-obsidian-900 inline-flex items-center justify-center group-hover:border-gold-300 transition shrink-0">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-gold-400/15 to-transparent rounded-lg"></div>
+                        <span class="font-serif text-gold-400 font-bold text-xs sm:text-base tracking-[0.16em] leading-none">AZMO</span>
                     </div>
-                    <div>
-                        <span class="block font-serif text-white font-semibold text-lg sm:text-xl tracking-wide leading-none">Ahmed EL Services</span>
-                        <span data-i18n="brandRole" class="block text-[10px] uppercase tracking-[0.22em] text-gold-400 mt-1.5 font-medium">Responsable de Trésorerie</span>
+                    <div class="min-w-0">
+                        <span class="block font-serif text-white font-semibold text-sm sm:text-xl tracking-wide leading-none truncate">Ahmed EL Services</span>
+                        <span data-i18n="brandRole" class="hidden sm:block text-[10px] uppercase tracking-[0.22em] text-gold-400 mt-1.5 font-medium truncate">Responsable de Trésorerie</span>
                     </div>
                 </a>
 
                 <!-- Navigation Desktop -->
-                <nav class="hidden xl:flex items-center gap-7 text-[13px] uppercase tracking-[0.12em] font-medium text-slate-300">
+                <nav class="hidden xl:flex items-center gap-6 text-[12px] uppercase tracking-[0.12em] font-medium text-slate-300">
                     <a href="#services" data-i18n="navServices" class="hover:text-gold-400 transition">Expertises</a>
                     <a href="#simulateur" data-i18n="navSim" class="hover:text-gold-400 transition">Simulateur BFR</a>
-                    <a href="#impacts" data-i18n="navImpacts" class="hover:text-gold-400 transition">Résultats</a>
+                    <a href="#cas" data-i18n="navCases" class="hover:text-gold-400 transition">Études de cas</a>
+                    <a href="#comparatif" data-i18n="navCompare" class="hover:text-gold-400 transition">Impact</a>
                     <a href="#methode" data-i18n="navMethod" class="hover:text-gold-400 transition">Protocole</a>
                     <a href="#profil" data-i18n="navProfile" class="hover:text-gold-400 transition">Cabinet</a>
                     <a href="#faq" data-i18n="navFaq" class="hover:text-gold-400 transition">FAQ</a>
                 </nav>
 
-                <!-- Contrôles droite -->
-                <div class="flex items-center gap-2.5 sm:gap-3.5 shrink-0">
-                    <!-- Sélecteur 3 Langues (Barre du haut) -->
-                    <div class="hidden sm:flex items-center rounded-full bg-obsidian-900 border border-white/10 p-1 text-[11px]">
-                        <button type="button" data-lang="fr" class="lang-btn px-2.5 py-1 rounded-full text-slate-300 hover:text-white transition">FR</button>
-                        <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded-full text-slate-300 hover:text-white transition">EN</button>
-                        <button type="button" data-lang="ary" class="lang-btn px-2.5 py-1 rounded-full text-slate-300 hover:text-white transition">الدارجة</button>
+                <!-- Contrôles droite (100% visibles sur mobile et laptop) -->
+                <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+                    <!-- Sélecteur 3 Langues direct (Mobile & Desktop) -->
+                    <div dir="ltr" class="flex items-center rounded-full bg-obsidian-900 border border-white/15 p-0.5 sm:p-1 text-[10px] sm:text-[11px]">
+                        <button type="button" data-lang="fr" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-slate-300 hover:text-white transition">FR</button>
+                        <button type="button" data-lang="en" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-slate-300 hover:text-white transition">EN</button>
+                        <button type="button" data-lang="ary" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-slate-300 hover:text-white transition">الدارجة</button>
                     </div>
 
-                    <a href="#contact" data-i18n="ctaHeader" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-obsidian-950 font-semibold text-xs uppercase tracking-wider rounded-lg transition shadow-lg shadow-gold-500/15">
+                    <a href="#contact" data-i18n="ctaHeader" class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-obsidian-950 font-semibold text-xs uppercase tracking-wider rounded-lg transition shadow-lg shadow-gold-500/15">
                         Consultation privée
                     </a>
 
-                    <button id="mobileMenuBtn" type="button" aria-label="Menu" class="xl:hidden p-2.5 rounded-lg bg-white/5 border border-white/10 text-slate-200 hover:text-gold-400 transition">
+                    <button id="mobileMenuBtn" type="button" aria-label="Menu" class="xl:hidden p-2 rounded-lg bg-white/5 border border-white/10 text-slate-200 hover:text-gold-400 transition">
                         <i id="menuIconOpen" data-lucide="menu" class="w-5 h-5"></i>
                         <i id="menuIconClose" data-lucide="x" class="w-5 h-5 hidden"></i>
                     </button>
@@ -177,97 +201,89 @@
             </div>
         </div>
 
-        <!-- Menu Mobile -->
-        <div id="mobileMenu" class="hidden xl:hidden bg-obsidian-950/98 border-t border-gold-400/15 px-5 py-6 space-y-4">
-            <!-- Sélecteur 3 Langues dédié au mobile -->
-            <div class="flex items-center justify-between gap-2 pb-4 border-b border-white/10">
-                <span data-i18n="langLabel" class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Langue</span>
-                <div class="grid grid-cols-3 gap-1.5 rounded-xl bg-obsidian-900 border border-white/15 p-1 text-xs min-w-[210px]">
-                    <button type="button" data-lang="fr" class="lang-btn py-2 px-3 rounded-lg text-slate-300 hover:text-white transition text-center">FR</button>
-                    <button type="button" data-lang="en" class="lang-btn py-2 px-3 rounded-lg text-slate-300 hover:text-white transition text-center">EN</button>
-                    <button type="button" data-lang="ary" class="lang-btn py-2 px-3 rounded-lg text-slate-300 hover:text-white transition text-center">الدارجة</button>
-                </div>
-            </div>
-
-            <div class="space-y-2">
-                <a href="#services" data-i18n="navServices" class="mobile-link block py-2 text-sm font-medium text-slate-300 hover:text-gold-400">Expertises</a>
-                <a href="#simulateur" data-i18n="navSim" class="mobile-link block py-2 text-sm font-medium text-slate-300 hover:text-gold-400">Simulateur BFR</a>
-                <a href="#impacts" data-i18n="navImpacts" class="mobile-link block py-2 text-sm font-medium text-slate-300 hover:text-gold-400">Résultats</a>
-                <a href="#methode" data-i18n="navMethod" class="mobile-link block py-2 text-sm font-medium text-slate-300 hover:text-gold-400">Protocole</a>
-                <a href="#profil" data-i18n="navProfile" class="mobile-link block py-2 text-sm font-medium text-slate-300 hover:text-gold-400">Cabinet</a>
-                <a href="#faq" data-i18n="navFaq" class="mobile-link block py-2 text-sm font-medium text-slate-300 hover:text-gold-400">FAQ</a>
+        <!-- Menu Mobile / Tablette -->
+        <div id="mobileMenu" class="hidden xl:hidden bg-obsidian-950/98 border-t border-gold-400/15 px-5 py-6 space-y-4 max-h-[82vh] overflow-y-auto">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                <a href="#services" data-i18n="navServices" class="mobile-link block py-2.5 px-3 rounded-lg hover:bg-white/5 text-sm font-medium text-slate-200 hover:text-gold-400">Expertises</a>
+                <a href="#simulateur" data-i18n="navSim" class="mobile-link block py-2.5 px-3 rounded-lg hover:bg-white/5 text-sm font-medium text-slate-200 hover:text-gold-400">Simulateur BFR</a>
+                <a href="#cas" data-i18n="navCases" class="mobile-link block py-2.5 px-3 rounded-lg hover:bg-white/5 text-sm font-medium text-slate-200 hover:text-gold-400">Études de cas</a>
+                <a href="#comparatif" data-i18n="navCompare" class="mobile-link block py-2.5 px-3 rounded-lg hover:bg-white/5 text-sm font-medium text-slate-200 hover:text-gold-400">Impact</a>
+                <a href="#methode" data-i18n="navMethod" class="mobile-link block py-2.5 px-3 rounded-lg hover:bg-white/5 text-sm font-medium text-slate-200 hover:text-gold-400">Protocole</a>
+                <a href="#profil" data-i18n="navProfile" class="mobile-link block py-2.5 px-3 rounded-lg hover:bg-white/5 text-sm font-medium text-slate-200 hover:text-gold-400">Cabinet</a>
+                <a href="#faq" data-i18n="navFaq" class="mobile-link block py-2.5 px-3 rounded-lg hover:bg-white/5 text-sm font-medium text-slate-200 hover:text-gold-400">FAQ</a>
             </div>
 
             <div class="pt-4 border-t border-white/10 flex flex-col sm:flex-row gap-3">
-                <a href="tel:0774146934" class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-white/5 border border-white/15 text-sm font-medium text-white">
+                <a dir="ltr" href="tel:0774146934" class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white/5 border border-white/15 text-sm font-medium text-white">
                     <i data-lucide="phone" class="w-4 h-4 text-gold-400"></i>
                     <span>0774146934</span>
                 </a>
-                <a href="#contact" data-i18n="ctaHeroPrimary" class="mobile-link flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-gold-400 text-obsidian-950 text-sm font-bold">
+                <a href="#contact" data-i18n="ctaHeroPrimary" class="mobile-link flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-gold-400 text-obsidian-950 text-sm font-bold">
                     Demander un diagnostic
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- HERO SECTION HAUTE COUTURE FINANCIÈRE -->
-    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-obsidian-950 luxury-grid">
-        <div class="absolute top-1/4 -start-32 w-96 h-96 bg-gold-400/10 rounded-full blur-[130px] pointer-events-none"></div>
-        <div class="absolute bottom-10 end-10 w-[500px] h-[500px] bg-blue-900/20 rounded-full blur-[150px] pointer-events-none"></div>
+    <!-- HERO SECTION PRESTIGE -->
+    <section id="heroSection" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-obsidian-950 luxury-grid">
+        <div id="heroSpotlight" class="pointer-events-none absolute -inset-px opacity-0 transition-opacity duration-500 hidden lg:block"></div>
+        <div class="absolute top-1/4 -start-32 w-80 sm:w-96 h-80 sm:h-96 bg-gold-400/12 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute bottom-10 end-10 w-80 sm:w-[500px] h-80 sm:h-[500px] bg-blue-900/20 rounded-full blur-[150px] pointer-events-none"></div>
 
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
-            <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-28 w-full">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-10 items-center">
                 <div class="lg:col-span-7">
-                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-gold-400/10 border border-gold-400/30 text-gold-300 text-xs font-semibold uppercase tracking-[0.2em] mb-8">
+                    <div class="inline-flex items-center gap-2.5 px-3.5 sm:px-4 py-1.5 rounded-full bg-gold-400/10 border border-gold-400/30 text-gold-300 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] mb-6 sm:mb-8">
                         <span class="w-1.5 h-1.5 rounded-full bg-gold-400 animate-ping"></span>
                         <span data-i18n="heroBadge">Conseil Privé & Trésorerie d'Entreprise</span>
                     </div>
 
-                    <h1 data-i18n-html="heroTitle" class="font-serif text-4xl sm:text-5xl lg:text-[62px] text-white font-semibold leading-[1.12] tracking-tight mb-7">
+                    <h1 data-i18n-html="heroTitle" class="font-serif text-3xl sm:text-5xl lg:text-[62px] text-white font-semibold leading-[1.14] tracking-tight mb-6 sm:mb-7">
                         L'architecture de votre <span class="text-gold-400 italic font-normal">liquidité</span>, pilotée avec précision.
                     </h1>
 
-                    <p data-i18n="heroSubtitle" class="text-base sm:text-lg text-slate-300/90 font-light leading-relaxed mb-10 max-w-2xl">
+                    <p data-i18n="heroSubtitle" class="text-sm sm:text-lg text-slate-300/90 font-light leading-relaxed mb-8 sm:mb-10 max-w-2xl">
                         Direction de trésorerie externalisée et conseil stratégique à distance. Nous structurons vos prévisions de cash-flow, libérons votre BFR et optimisons vos conditions bancaires sous strict accord de confidentialité.
                     </p>
 
-                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-                        <a href="#contact" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-obsidian-950 font-bold rounded-lg text-sm uppercase tracking-wider transition shadow-2xl shadow-gold-500/20">
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
+                        <a href="#contact" class="inline-flex items-center justify-center gap-3 px-7 sm:px-8 py-4 bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-obsidian-950 font-bold rounded-xl text-xs sm:text-sm uppercase tracking-wider transition shadow-2xl shadow-gold-500/20">
                             <span data-i18n="ctaHeroPrimary">Demander un diagnostic</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
 
-                        <a href="https://wa.me/212774146934?text=Bonjour%20Ahmed%20EL%20Services%2C%20je%20souhaite%20%C3%A9changer%20au%20sujet%20d'un%20accompagnement%20en%20gestion%20de%20tr%C3%A9sorerie." data-wa-phone="212774146934" data-wa-text="Bonjour Ahmed EL Services, je souhaite échanger au sujet d'un accompagnement en gestion de trésorerie." target="_blank" rel="noopener noreferrer" class="whatsapp-smart-link inline-flex items-center justify-center gap-2.5 px-7 py-4 bg-white/[0.04] hover:bg-white/[0.08] text-white border border-white/15 font-medium rounded-lg text-sm transition">
+                        <a href="https://wa.me/212774146934?text=Bonjour%20Ahmed%20EL%20Services%2C%20je%20souhaite%20%C3%A9changer%20au%20sujet%20d'un%20accompagnement%20en%20gestion%20de%20tr%C3%A9sorerie." data-wa-phone="212774146934" data-wa-text="Bonjour Ahmed EL Services, je souhaite échanger au sujet d'un accompagnement en gestion de trésorerie." target="_blank" rel="noopener noreferrer" class="whatsapp-smart-link inline-flex items-center justify-center gap-2.5 px-7 py-4 bg-white/[0.04] hover:bg-white/[0.09] text-white border border-white/15 font-medium rounded-xl text-xs sm:text-sm transition">
                             <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
                             <span data-i18n="ctaWhatsapp">Ligne directe WhatsApp</span>
                         </a>
                     </div>
 
-                    <!-- Indicateurs de réassurance -->
-                    <div class="mt-12 pt-8 border-t border-white/10 grid grid-cols-3 gap-4 max-w-xl">
+                    <!-- Indicateurs de confiance -->
+                    <div class="mt-10 sm:mt-12 pt-7 sm:pt-8 border-t border-white/10 grid grid-cols-3 gap-3 sm:gap-4 max-w-xl">
                         <div>
                             <p dir="ltr" class="font-serif text-2xl sm:text-3xl text-gold-400 font-bold">12+</p>
-                            <p data-i18n="stat1" class="text-xs text-slate-400 mt-0.5">Années d'expertise</p>
+                            <p data-i18n="stat1" class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Années d'expertise</p>
                         </div>
                         <div>
                             <p dir="ltr" class="font-serif text-2xl sm:text-3xl text-white font-bold">100%</p>
-                            <p data-i18n="stat2" class="text-xs text-slate-400 mt-0.5">Sous accord NDA</p>
+                            <p data-i18n="stat2" class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Sous accord NDA</p>
                         </div>
                         <div>
                             <p dir="ltr" class="font-serif text-2xl sm:text-3xl text-white font-bold">24h</p>
-                            <p data-i18n="stat3" class="text-xs text-slate-400 mt-0.5">Délai de réponse</p>
+                            <p data-i18n="stat3" class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Délai de réponse</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- Carte Exécutive Prestige (Droite) -->
+                <!-- Carte Exécutive Prestige -->
                 <div class="lg:col-span-5">
-                    <div class="glass-panel rounded-2xl p-8 sm:p-9 gold-glow relative overflow-hidden">
+                    <div class="glass-panel rounded-2xl p-6 sm:p-9 gold-glow relative overflow-hidden">
                         <div class="absolute top-0 end-0 w-32 h-32 bg-gold-400/10 rounded-bl-full pointer-events-none"></div>
 
-                        <div class="flex items-center justify-between gap-3 border-b border-white/10 pb-6">
+                        <div class="flex items-center justify-between gap-3 border-b border-white/10 pb-5 sm:pb-6">
                             <div>
-                                <span data-i18n="execLabel" class="text-[11px] uppercase tracking-[0.25em] text-gold-400 font-semibold">Direction & Conseil</span>
+                                <span data-i18n="execLabel" class="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-gold-400 font-semibold">Direction & Conseil</span>
                                 <h2 class="font-serif text-2xl sm:text-3xl text-white font-semibold mt-1">Ahmed EL Services</h2>
                                 <p data-i18n="brandRole" class="text-xs text-slate-400 mt-0.5">Responsable de Trésorerie</p>
                             </div>
@@ -276,8 +292,8 @@
                             </div>
                         </div>
 
-                        <!-- Graphique stylisé de trésorerie -->
-                        <div class="my-7 p-5 rounded-xl bg-obsidian-950/80 border border-white/5">
+                        <!-- Graphique de trésorerie -->
+                        <div class="my-6 sm:my-7 p-4 sm:p-5 rounded-xl bg-obsidian-950/80 border border-white/5">
                             <div class="flex items-center justify-between text-xs mb-3">
                                 <span data-i18n="chartTitle" class="text-slate-400">Visibilité Cash-Flow (13 semaines)</span>
                                 <span dir="ltr" class="text-emerald-400 font-semibold flex items-center gap-1">
@@ -295,22 +311,22 @@
                             </div>
                         </div>
 
-                        <div class="space-y-3 text-xs sm:text-sm text-slate-300 mb-7">
-                            <div class="flex items-center justify-between py-2 border-b border-white/5">
+                        <div class="space-y-2.5 text-xs sm:text-sm text-slate-300 mb-6 sm:mb-7">
+                            <div class="flex items-center justify-between gap-2 py-2 border-b border-white/5">
                                 <span data-i18n="locKey" class="text-slate-400">Localisation</span>
-                                <span data-i18n="locVal" class="font-medium text-white">Tanger, MAROC (International)</span>
+                                <span data-i18n="locVal" class="font-medium text-white text-end">Tanger, MAROC (International)</span>
                             </div>
-                            <div class="flex items-center justify-between py-2 border-b border-white/5">
+                            <div class="flex items-center justify-between gap-2 py-2 border-b border-white/5">
                                 <span data-i18n="toolsKey" class="text-slate-400">Environnements</span>
-                                <span dir="ltr" class="font-medium text-white">SAP, Sage XRT, Kyriba, Power BI</span>
+                                <span dir="ltr" class="font-medium text-white text-end">SAP, Sage XRT, Kyriba, Power BI</span>
                             </div>
-                            <div class="flex items-center justify-between py-2">
+                            <div class="flex items-center justify-between gap-2 py-2">
                                 <span data-i18n="directKey" class="text-slate-400">Contact direct</span>
                                 <a dir="ltr" href="tel:0774146934" class="font-semibold text-gold-400 hover:text-gold-300">0774146934</a>
                             </div>
                         </div>
 
-                        <a href="#simulateur" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-lg bg-white/5 hover:bg-gold-400/15 border border-gold-400/30 text-gold-300 text-xs uppercase tracking-wider font-semibold transition">
+                        <a href="#simulateur" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-white/5 hover:bg-gold-400/15 border border-gold-400/30 text-gold-300 text-xs uppercase tracking-wider font-semibold transition">
                             <i data-lucide="calculator" class="w-4 h-4"></i>
                             <span data-i18n="cardSimCta">Simuler votre potentiel de cash</span>
                         </a>
@@ -321,9 +337,9 @@
     </section>
 
     <!-- SECTION EXPERTISES (6 PILIERS) -->
-    <section id="services" class="py-24 lg:py-32 bg-pearl">
+    <section id="services" class="py-20 sm:py-24 lg:py-32 bg-pearl">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-16 reveal">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 sm:mb-16 reveal">
                 <div class="max-w-2xl">
                     <span data-i18n="servicesEyebrow" class="text-gold-600 font-bold text-xs uppercase tracking-[0.25em]">Piliers d'intervention</span>
                     <h2 data-i18n="servicesTitle" class="font-serif text-3xl sm:text-5xl text-obsidian-950 font-semibold mt-3 leading-tight">
@@ -335,10 +351,9 @@
                 </p>
             </div>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
-                <!-- Pilier 1 -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200/80 luxury-card reveal">
-                    <div class="flex items-center justify-between mb-7">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+                <div class="bg-white p-7 sm:p-8 rounded-2xl border border-slate-200/80 luxury-card reveal">
+                    <div class="flex items-center justify-between mb-6">
                         <div class="w-12 h-12 rounded-xl bg-obsidian-950 text-gold-400 flex items-center justify-center">
                             <i data-lucide="trending-up" class="w-5 h-5"></i>
                         </div>
@@ -354,9 +369,8 @@
                     </div>
                 </div>
 
-                <!-- Pilier 2 -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200/80 luxury-card reveal">
-                    <div class="flex items-center justify-between mb-7">
+                <div class="bg-white p-7 sm:p-8 rounded-2xl border border-slate-200/80 luxury-card reveal">
+                    <div class="flex items-center justify-between mb-6">
                         <div class="w-12 h-12 rounded-xl bg-obsidian-950 text-gold-400 flex items-center justify-center">
                             <i data-lucide="landmark" class="w-5 h-5"></i>
                         </div>
@@ -372,9 +386,8 @@
                     </div>
                 </div>
 
-                <!-- Pilier 3 -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200/80 luxury-card reveal">
-                    <div class="flex items-center justify-between mb-7">
+                <div class="bg-white p-7 sm:p-8 rounded-2xl border border-slate-200/80 luxury-card reveal">
+                    <div class="flex items-center justify-between mb-6">
                         <div class="w-12 h-12 rounded-xl bg-obsidian-950 text-gold-400 flex items-center justify-center">
                             <i data-lucide="refresh-cw" class="w-5 h-5"></i>
                         </div>
@@ -390,9 +403,8 @@
                     </div>
                 </div>
 
-                <!-- Pilier 4 -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200/80 luxury-card reveal">
-                    <div class="flex items-center justify-between mb-7">
+                <div class="bg-white p-7 sm:p-8 rounded-2xl border border-slate-200/80 luxury-card reveal">
+                    <div class="flex items-center justify-between mb-6">
                         <div class="w-12 h-12 rounded-xl bg-obsidian-950 text-gold-400 flex items-center justify-center">
                             <i data-lucide="shield-alert" class="w-5 h-5"></i>
                         </div>
@@ -408,9 +420,8 @@
                     </div>
                 </div>
 
-                <!-- Pilier 5 -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200/80 luxury-card reveal">
-                    <div class="flex items-center justify-between mb-7">
+                <div class="bg-white p-7 sm:p-8 rounded-2xl border border-slate-200/80 luxury-card reveal">
+                    <div class="flex items-center justify-between mb-6">
                         <div class="w-12 h-12 rounded-xl bg-obsidian-950 text-gold-400 flex items-center justify-center">
                             <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
                         </div>
@@ -426,11 +437,10 @@
                     </div>
                 </div>
 
-                <!-- Pilier 6 Signature -->
-                <div class="bg-obsidian-950 p-8 rounded-2xl border border-gold-400/30 text-white flex flex-col justify-between luxury-card reveal relative overflow-hidden">
+                <div class="bg-obsidian-950 p-7 sm:p-8 rounded-2xl border border-gold-400/35 text-white flex flex-col justify-between luxury-card reveal relative overflow-hidden">
                     <div class="absolute -bottom-10 -end-10 w-36 h-36 bg-gold-400/10 rounded-full blur-2xl pointer-events-none"></div>
                     <div>
-                        <div class="flex items-center justify-between mb-7">
+                        <div class="flex items-center justify-between mb-6">
                             <div class="w-12 h-12 rounded-xl bg-gold-400/15 text-gold-400 flex items-center justify-center border border-gold-400/30">
                                 <i data-lucide="crown" class="w-5 h-5"></i>
                             </div>
@@ -450,137 +460,236 @@
         </div>
     </section>
 
-    <!-- SIMULATEUR INTERACTIF DE LIBÉRATION DE CASH -->
-    <section id="simulateur" class="py-24 bg-obsidian-950 text-white border-y border-gold-400/15 luxury-grid">
+    <!-- SIMULATEUR BFR NIVEAU 2 (DSO + DPO + ÉCONOMIES BANCAIRES + ENVOI WHATSAPP) -->
+    <section id="simulateur" class="py-20 sm:py-24 bg-obsidian-950 text-white border-y border-gold-400/15 luxury-grid">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
-                <span data-i18n="simEyebrow" class="text-gold-400 font-semibold text-xs uppercase tracking-[0.25em]">Outil interactif</span>
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14 reveal">
+                <span data-i18n="simEyebrow" class="text-gold-400 font-semibold text-xs uppercase tracking-[0.25em]">Simulateur Exécutif BFR</span>
                 <h2 data-i18n="simTitle" class="font-serif text-3xl sm:text-5xl font-semibold mt-3">
-                    Estimez le cash immobilisé dans votre cycle client
+                    Calculez le cash immobilisé dans votre cycle d'exploitation
                 </h2>
                 <p data-i18n="simSub" class="text-slate-400 text-sm sm:text-base mt-4">
-                    Ajustez votre chiffre d'affaires annuel et le nombre de jours d'encaissement gagnés grâce à une structuration du recouvrement.
+                    Simulez l'impact d'une réduction de vos délais clients (DSO) et d'une meilleure synchronisation fournisseurs (DPO) sur votre liquidité et vos frais financiers.
                 </p>
             </div>
 
-            <div class="glass-panel rounded-3xl p-7 sm:p-10 lg:p-12 gold-glow reveal">
-                <div class="grid lg:grid-cols-12 gap-10 items-center">
-                    <div class="lg:col-span-7 space-y-8">
+            <div class="glass-panel rounded-3xl p-6 sm:p-10 lg:p-12 gold-glow reveal">
+                <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                    <div class="lg:col-span-7 space-y-7">
                         <!-- Slider 1 : Chiffre d'affaires -->
                         <div>
-                            <div class="flex items-center justify-between mb-3">
-                                <label for="caRange" data-i18n="simCaLabel" class="text-sm font-medium text-slate-300">Chiffre d'affaires annuel</label>
-                                <span id="caValue" class="font-serif text-2xl text-gold-400 font-bold">10 000 000 MAD</span>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                                <label for="caRange" data-i18n="simCaLabel" class="text-xs sm:text-sm font-medium text-slate-300">Chiffre d'affaires annuel</label>
+                                <span id="caValue" dir="ltr" class="font-serif text-xl sm:text-2xl text-gold-400 font-bold">15 000 000 MAD</span>
                             </div>
-                            <input id="caRange" type="range" min="1000000" max="100000000" step="1000000" value="10000000" class="w-full">
-                            <div dir="ltr" class="flex justify-between text-[11px] text-slate-500 mt-2">
+                            <input id="caRange" type="range" min="1000000" max="120000000" step="1000000" value="15000000" class="w-full">
+                            <div dir="ltr" class="flex justify-between text-[11px] text-slate-500 mt-1.5">
                                 <span>1M</span>
-                                <span>50M</span>
-                                <span>100M</span>
+                                <span>60M</span>
+                                <span>120M</span>
                             </div>
                         </div>
 
-                        <!-- Slider 2 : Jours DSO gagnés -->
+                        <!-- Slider 2 : Jours clients (DSO) gagnés -->
                         <div>
-                            <div class="flex items-center justify-between mb-3">
-                                <label for="daysRange" data-i18n="simDaysLabel" class="text-sm font-medium text-slate-300">Réduction du délai d'encaissement (DSO)</label>
-                                <span id="daysValue" class="font-serif text-2xl text-white font-bold">12 jours</span>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                                <label for="daysRange" data-i18n="simDaysLabel" class="text-xs sm:text-sm font-medium text-slate-300">Réduction du délai d'encaissement clients (DSO)</label>
+                                <span id="daysValue" class="font-serif text-xl sm:text-2xl text-white font-bold">10 jours</span>
                             </div>
-                            <input id="daysRange" type="range" min="3" max="45" step="1" value="12" class="w-full">
-                            <div dir="ltr" class="flex justify-between text-[11px] text-slate-500 mt-2">
-                                <span>3</span>
+                            <input id="daysRange" type="range" min="0" max="45" step="1" value="10" class="w-full">
+                            <div dir="ltr" class="flex justify-between text-[11px] text-slate-500 mt-1.5">
+                                <span>0</span>
                                 <span>20</span>
                                 <span>45</span>
                             </div>
                         </div>
 
+                        <!-- Slider 3 : Jours fournisseurs (DPO) optimisés -->
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                                <label for="dpoRange" data-i18n="simDpoLabel" class="text-xs sm:text-sm font-medium text-slate-300">Optimisation des délais fournisseurs (DPO)</label>
+                                <span id="dpoValue" class="font-serif text-xl sm:text-2xl text-white font-bold">5 jours</span>
+                            </div>
+                            <input id="dpoRange" type="range" min="0" max="30" step="1" value="5" class="w-full">
+                            <div dir="ltr" class="flex justify-between text-[11px] text-slate-500 mt-1.5">
+                                <span>0</span>
+                                <span>15</span>
+                                <span>30</span>
+                            </div>
+                        </div>
+
                         <!-- Sélecteur Devise -->
-                        <div class="flex items-center gap-3 pt-2">
+                        <div class="flex flex-wrap items-center gap-3 pt-1">
                             <span data-i18n="simCurrLabel" class="text-xs text-slate-400">Devise d'affichage :</span>
-                            <div dir="ltr" class="inline-flex rounded-lg bg-obsidian-950 border border-white/10 p-1 text-xs">
-                                <button type="button" data-curr="MAD" class="curr-btn px-3 py-1 rounded bg-gold-400 text-obsidian-950 font-bold">MAD</button>
-                                <button type="button" data-curr="EUR" class="curr-btn px-3 py-1 rounded text-slate-300 hover:text-white">EUR (€)</button>
-                                <button type="button" data-curr="USD" class="curr-btn px-3 py-1 rounded text-slate-300 hover:text-white">USD ($)</button>
+                            <div dir="ltr" class="inline-flex rounded-xl bg-obsidian-950 border border-white/15 p-1 text-xs">
+                                <button type="button" data-curr="MAD" class="curr-btn px-3 py-1.5 rounded-lg bg-gold-400 text-obsidian-950 font-bold">MAD</button>
+                                <button type="button" data-curr="EUR" class="curr-btn px-3 py-1.5 rounded-lg text-slate-300 hover:text-white">EUR (€)</button>
+                                <button type="button" data-curr="USD" class="curr-btn px-3 py-1.5 rounded-lg text-slate-300 hover:text-white">USD ($)</button>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Résultat -->
-                    <div class="lg:col-span-5 bg-obsidian-950/90 border border-gold-400/30 rounded-2xl p-7 text-center space-y-5">
-                        <p data-i18n="simResultLabel" class="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold">Trésorerie potentiellement libérée</p>
-                        <p id="cashUnlocked" class="font-serif text-4xl sm:text-5xl text-white font-bold tracking-tight">328 767 MAD</p>
+                    <!-- Carte Résultats -->
+                    <div class="lg:col-span-5 bg-obsidian-950/95 border border-gold-400/35 rounded-2xl p-6 sm:p-7 text-center space-y-5">
+                        <div>
+                            <p data-i18n="simResultLabel" class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold">Trésorerie potentiellement libérée</p>
+                            <p id="cashUnlocked" dir="ltr" class="font-serif text-3xl sm:text-5xl text-white font-bold tracking-tight mt-2">513 699 MAD</p>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25">
+                            <p data-i18n="simInterestLabel" class="text-[11px] text-emerald-300 uppercase tracking-wider font-semibold">Économie annuelle estimée sur découvert (~7.5%)</p>
+                            <p id="interestSaved" dir="ltr" class="font-serif text-2xl text-emerald-400 font-bold mt-1">38 527 MAD / an</p>
+                        </div>
+
                         <p data-i18n="simResultNote" class="text-xs text-slate-400 leading-relaxed">
-                            Soit une réserve de liquidité immédiate sans recourir au découvert bancaire ni augmenter votre endettement.
+                            Liquide généré en interne sans recourir au crédit bancaire ni alourdir votre bilan.
                         </p>
-                        <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-lg bg-gold-400 hover:bg-gold-300 text-obsidian-950 font-bold text-xs uppercase tracking-wider transition">
-                            <span data-i18n="simCta">Analyser mon BFR réel</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                        </a>
+
+                        <div class="space-y-2.5 pt-1">
+                            <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-gold-400 hover:bg-gold-300 text-obsidian-950 font-bold text-xs uppercase tracking-wider transition">
+                                <span data-i18n="simCta">Analyser mon BFR réel</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                            <button id="sendSimWhatsappBtn" type="button" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/35 text-emerald-300 font-semibold text-xs transition">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                <span data-i18n="simWaCta">Envoyer cette simulation sur WhatsApp</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECTION RÉSULTATS & CAS TYPES -->
-    <section id="impacts" class="py-24 bg-white">
+    <!-- ÉTUDES DE CAS ANONYMISÉES -->
+    <section id="cas" class="py-20 sm:py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-2xl mb-16 reveal">
-                <span data-i18n="impactsEyebrow" class="text-gold-600 font-bold text-xs uppercase tracking-[0.25em]">Impact opérationnel</span>
-                <h2 data-i18n="impactsTitle" class="font-serif text-3xl sm:text-5xl text-obsidian-950 font-semibold mt-3">
-                    Des résultats mesurables dès les premières semaines
+            <div class="max-w-2xl mb-14 sm:mb-16 reveal">
+                <span data-i18n="casesEyebrow" class="text-gold-600 font-bold text-xs uppercase tracking-[0.25em]">Missions & Études de cas</span>
+                <h2 data-i18n="casesTitle" class="font-serif text-3xl sm:text-5xl text-obsidian-950 font-semibold mt-3">
+                    Exemples concrets d'accompagnement
+                </h2>
+                <p data-i18n="casesSub" class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+                    Illustrations anonymisées de problématiques résolues pour des dirigeants de PME et groupes multi-activités.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Cas 1 -->
+                <div class="p-7 sm:p-8 rounded-2xl bg-pearl border border-slate-200/90 luxury-card reveal flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span data-i18n="c1Sector" class="text-[11px] font-bold uppercase tracking-wider text-gold-600 bg-gold-400/15 px-3 py-1 rounded-full">Import-Export & Négoce</span>
+                            <span dir="ltr" class="font-serif text-sm font-bold text-obsidian-950">-14 j DSO</span>
+                        </div>
+                        <h3 data-i18n="c1Title" class="font-serif text-2xl font-semibold text-obsidian-950 mb-3">Tensions de trésorerie malgré un CA en hausse</h3>
+                        <p data-i18n="c1Desc" class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Mise en place d'un prévisionnel glissant à 13 semaines, segmentation des relances clients et renégociation des lignes d'escompte et de change.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-semibold text-obsidian-950">
+                        <span data-i18n="c1ResultLabel">Résultat clé</span>
+                        <span data-i18n="c1ResultVal" class="text-emerald-700">+1,4M MAD libérés</span>
+                    </div>
+                </div>
+
+                <!-- Cas 2 -->
+                <div class="p-7 sm:p-8 rounded-2xl bg-pearl border border-slate-200/90 luxury-card reveal flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span data-i18n="c2Sector" class="text-[11px] font-bold uppercase tracking-wider text-gold-600 bg-gold-400/15 px-3 py-1 rounded-full">Industrie & Production</span>
+                            <span dir="ltr" class="font-serif text-sm font-bold text-obsidian-950">-22% Frais</span>
+                        </div>
+                        <h3 data-i18n="c2Title" class="font-serif text-2xl font-semibold text-obsidian-950 mb-3">Audit bancaire & équilibrage multi-comptes</h3>
+                        <p data-i18n="c2Desc" class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Contrôle complet des tickets d'agios sur 4 banques, suppression des découverts croisés inutiles et renégociation des commissions de mouvement.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-semibold text-obsidian-950">
+                        <span data-i18n="c2ResultLabel">Résultat clé</span>
+                        <span data-i18n="c2ResultVal" class="text-emerald-700">Économie annuelle directe</span>
+                    </div>
+                </div>
+
+                <!-- Cas 3 -->
+                <div class="p-7 sm:p-8 rounded-2xl bg-pearl border border-slate-200/90 luxury-card reveal flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span data-i18n="c3Sector" class="text-[11px] font-bold uppercase tracking-wider text-gold-600 bg-gold-400/15 px-3 py-1 rounded-full">Services & Distribution</span>
+                            <span dir="ltr" class="font-serif text-sm font-bold text-obsidian-950">100% NDA</span>
+                        </div>
+                        <h3 data-i18n="c3Title" class="font-serif text-2xl font-semibold text-obsidian-950 mb-3">Direction de trésorerie externalisée</h3>
+                        <p data-i18n="c3Desc" class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Pilotage hebdomadaire à distance, sécurisation des circuits de validation des virements et reporting exécutif mensuel pour la direction.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-semibold text-obsidian-950">
+                        <span data-i18n="c3ResultLabel">Résultat clé</span>
+                        <span data-i18n="c3ResultVal" class="text-emerald-700">Visibilité totale à 90 jours</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TABLEAU COMPARATIF : AVANT / APRÈS -->
+    <section id="comparatif" class="py-20 sm:py-24 bg-pearl border-t border-slate-200/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14 reveal">
+                <span data-i18n="compEyebrow" class="text-gold-600 font-bold text-xs uppercase tracking-[0.25em]">Transformation</span>
+                <h2 data-i18n="compTitle" class="font-serif text-3xl sm:text-5xl text-obsidian-950 font-semibold mt-3">
+                    De la gestion réactive au pilotage stratégique
                 </h2>
             </div>
 
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="p-8 rounded-2xl bg-pearl border border-slate-200/80 luxury-card reveal">
-                    <span data-i18n="i1Tag" class="inline-block text-[11px] font-bold uppercase tracking-widest text-gold-600 mb-3">Prévisibilité</span>
-                    <h3 data-i18n="i1Title" class="font-serif text-2xl font-semibold text-obsidian-950 mb-3">Zéro tension de liquidité</h3>
-                    <p data-i18n="i1Desc" class="text-slate-600 text-sm leading-relaxed mb-6">
-                        Déploiement d'un budget de trésorerie glissant sur 13 semaines pour anticiper les creux et négocier les lignes de financement en amont.
-                    </p>
-                    <div data-i18n="i1Out" class="pt-4 border-t border-slate-200/70 text-xs font-semibold text-obsidian-900">
-                        Livrable : Modèle Cash-Flow & revue hebdomadaire
+            <div class="grid md:grid-cols-2 gap-6 sm:gap-8 reveal">
+                <!-- Colonne Sans -->
+                <div class="bg-white p-7 sm:p-9 rounded-2xl border border-slate-200/90">
+                    <div class="flex items-center gap-3 pb-5 mb-6 border-b border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center shrink-0">
+                            <i data-lucide="x" class="w-5 h-5"></i>
+                        </div>
+                        <h3 data-i18n="compWithoutTitle" class="font-serif text-2xl font-semibold text-slate-700">Sans pilotage dédié</h3>
                     </div>
+                    <ul class="space-y-4 text-sm text-slate-600">
+                        <li class="flex items-start gap-3"><span class="text-slate-400 font-bold mt-0.5">—</span><span data-i18n="compW1">Consultation des soldes au jour le jour sans visibilité à 13 semaines</span></li>
+                        <li class="flex items-start gap-3"><span class="text-slate-400 font-bold mt-0.5">—</span><span data-i18n="compW2">Recours fréquent au découvert bancaire coûteux par manque d'anticipation</span></li>
+                        <li class="flex items-start gap-3"><span class="text-slate-400 font-bold mt-0.5">—</span><span data-i18n="compW3">Frais et commissions bancaires rarement audités ou renégociés</span></li>
+                        <li class="flex items-start gap-3"><span class="text-slate-400 font-bold mt-0.5">—</span><span data-i18n="compW4">Cash immobilisé dans des factures clients en retard</span></li>
+                    </ul>
                 </div>
 
-                <div class="p-8 rounded-2xl bg-pearl border border-slate-200/80 luxury-card reveal">
-                    <span data-i18n="i2Tag" class="inline-block text-[11px] font-bold uppercase tracking-widest text-gold-600 mb-3">Performance</span>
-                    <h3 data-i18n="i2Title" class="font-serif text-2xl font-semibold text-obsidian-950 mb-3">Libération de cash interne</h3>
-                    <p data-i18n="i2Desc" class="text-slate-600 text-sm leading-relaxed mb-6">
-                        Structuration des relances clients et synchronisation des décaissements fournisseurs pour renforcer l'autonomie financière.
-                    </p>
-                    <div data-i18n="i2Out" class="pt-4 border-t border-slate-200/70 text-xs font-semibold text-obsidian-900">
-                        Livrable : Tableau de bord DSO / DPO
+                <!-- Colonne Avec -->
+                <div class="bg-obsidian-950 text-white p-7 sm:p-9 rounded-2xl border border-gold-400/40 shadow-xl">
+                    <div class="flex items-center gap-3 pb-5 mb-6 border-b border-white/10">
+                        <div class="w-10 h-10 rounded-full bg-gold-400/20 text-gold-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="check" class="w-5 h-5"></i>
+                        </div>
+                        <h3 data-i18n="compWithTitle" class="font-serif text-2xl font-semibold text-white">Avec Ahmed EL Services</h3>
                     </div>
-                </div>
-
-                <div class="p-8 rounded-2xl bg-pearl border border-slate-200/80 luxury-card reveal">
-                    <span data-i18n="i3Tag" class="inline-block text-[11px] font-bold uppercase tracking-widest text-gold-600 mb-3">Gouvernance</span>
-                    <h3 data-i18n="i3Title" class="font-serif text-2xl font-semibold text-obsidian-950 mb-3">Maîtrise bancaire & sécurité</h3>
-                    <p data-i18n="i3Desc" class="text-slate-600 text-sm leading-relaxed mb-6">
-                        Audit complet des frais bancaires, contrôle des dates de valeur et sécurisation des validations de virements multi-comptes.
-                    </p>
-                    <div data-i18n="i3Out" class="pt-4 border-t border-slate-200/70 text-xs font-semibold text-obsidian-900">
-                        Livrable : Rapport d'audit & charte de contrôle
-                    </div>
+                    <ul class="space-y-4 text-sm text-slate-200">
+                        <li class="flex items-start gap-3"><span class="text-gold-400 font-bold mt-0.5">✓</span><span data-i18n="compA1">Plan de trésorerie glissant à 13 semaines actualisé chaque semaine</span></li>
+                        <li class="flex items-start gap-3"><span class="text-gold-400 font-bold mt-0.5">✓</span><span data-i18n="compA2">Équilibrage intelligent des comptes et réduction des frais financiers</span></li>
+                        <li class="flex items-start gap-3"><span class="text-gold-400 font-bold mt-0.5">✓</span><span data-i18n="compA3">Audit bancaire précis et négociation d'égal à égal avec vos banques</span></li>
+                        <li class="flex items-start gap-3"><span class="text-gold-400 font-bold mt-0.5">✓</span><span data-i18n="compA4">Accélération des encaissements (DSO) et gouvernance BFR maîtrisée</span></li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- PROTOCOLE D'INTERVENTION -->
-    <section id="methode" class="py-24 bg-pearl border-y border-slate-200/80">
+    <section id="methode" class="py-20 sm:py-24 bg-white border-y border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+            <div class="text-center max-w-2xl mx-auto mb-14 sm:mb-16 reveal">
                 <span data-i18n="methodEyebrow" class="text-gold-600 font-bold text-xs uppercase tracking-[0.25em]">Protocole confidentiel</span>
                 <h2 data-i18n="methodTitle" class="font-serif text-3xl sm:text-5xl text-obsidian-950 font-semibold mt-3">
                     Trois étapes vers une trésorerie maîtrisée
                 </h2>
             </div>
 
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded-2xl border border-slate-200/80 relative reveal">
+            <div class="grid md:grid-cols-3 gap-6 sm:gap-8">
+                <div class="bg-pearl p-7 sm:p-8 rounded-2xl border border-slate-200/80 relative reveal">
                     <span class="font-serif text-5xl font-bold text-gold-400/25 absolute top-6 end-7">I</span>
                     <div data-i18n="m1Step" class="text-gold-600 font-bold text-xs uppercase tracking-widest mb-2">PHASE 01</div>
                     <h3 data-i18n="m1Title" class="font-serif text-2xl font-semibold text-obsidian-950 mb-3">Diagnostic & Accord NDA</h3>
@@ -589,7 +698,7 @@
                     </p>
                 </div>
 
-                <div class="bg-white p-8 rounded-2xl border border-slate-200/80 relative reveal">
+                <div class="bg-pearl p-7 sm:p-8 rounded-2xl border border-slate-200/80 relative reveal">
                     <span class="font-serif text-5xl font-bold text-gold-400/25 absolute top-6 end-7">II</span>
                     <div data-i18n="m2Step" class="text-gold-600 font-bold text-xs uppercase tracking-widest mb-2">PHASE 02</div>
                     <h3 data-i18n="m2Title" class="font-serif text-2xl font-semibold text-obsidian-950 mb-3">Architecture & Outils</h3>
@@ -598,7 +707,7 @@
                     </p>
                 </div>
 
-                <div class="bg-white p-8 rounded-2xl border border-slate-200/80 relative reveal">
+                <div class="bg-pearl p-7 sm:p-8 rounded-2xl border border-slate-200/80 relative reveal">
                     <span class="font-serif text-5xl font-bold text-gold-400/25 absolute top-6 end-7">III</span>
                     <div data-i18n="m3Step" class="text-gold-600 font-bold text-xs uppercase tracking-widest mb-2">PHASE 03</div>
                     <h3 data-i18n="m3Title" class="font-serif text-2xl font-semibold text-obsidian-950 mb-3">Pilotage Continu</h3>
@@ -611,13 +720,13 @@
     </section>
 
     <!-- SECTION IDENTITÉ & PARCOURS -->
-    <section id="profil" class="py-24 bg-white">
+    <section id="profil" class="py-20 sm:py-24 bg-pearl">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="rounded-3xl bg-obsidian-950 text-white overflow-hidden border border-gold-400/20 shadow-2xl reveal">
+            <div class="rounded-3xl bg-obsidian-950 text-white overflow-hidden border border-gold-400/25 shadow-2xl reveal">
                 <div class="grid lg:grid-cols-12">
-                    <div class="lg:col-span-5 p-9 sm:p-12 bg-gradient-to-br from-obsidian-900 to-obsidian-950 border-b lg:border-b-0 lg:border-e border-white/10 flex flex-col justify-between">
+                    <div class="lg:col-span-5 p-7 sm:p-12 bg-gradient-to-br from-obsidian-900 to-obsidian-950 border-b lg:border-b-0 lg:border-e border-white/10 flex flex-col justify-between">
                         <div class="flex items-center justify-between gap-2">
-                            <div dir="ltr" class="px-4 py-2 rounded border border-gold-400/50 bg-obsidian-950 shrink-0">
+                            <div dir="ltr" class="px-4 py-2 rounded-lg border border-gold-400/50 bg-obsidian-950 shrink-0">
                                 <span class="font-serif text-gold-400 font-bold tracking-[0.2em]">AZMO</span>
                             </div>
                             <span data-i18n="badgeOnline" class="text-xs text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 rounded-full">
@@ -625,7 +734,7 @@
                             </span>
                         </div>
 
-                        <div class="my-10 space-y-4">
+                        <div class="my-8 sm:my-10 space-y-4">
                             <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/10">
                                 <p data-i18n="expDuration" class="font-serif text-4xl text-gold-400 font-bold">12 ans</p>
                                 <p data-i18n="profileCardExp" class="text-xs text-slate-300 mt-1.5">D'expérience en direction et gestion de trésorerie d'entreprise</p>
@@ -643,14 +752,14 @@
                         </div>
 
                         <div class="pt-5 border-t border-white/10">
-                            <p class="font-serif text-3xl text-white font-semibold">Ahmed EL Services</p>
+                            <p class="font-serif text-2xl sm:text-3xl text-white font-semibold">Ahmed EL Services</p>
                             <p data-i18n="brandRole" class="text-gold-400 text-xs uppercase tracking-[0.2em] mt-1">Responsable de Trésorerie</p>
                         </div>
                     </div>
 
-                    <div class="lg:col-span-7 p-9 sm:p-12 lg:p-16 flex flex-col justify-center">
+                    <div class="lg:col-span-7 p-7 sm:p-12 lg:p-16 flex flex-col justify-center">
                         <span data-i18n="profileEyebrow" class="text-gold-400 font-bold text-xs uppercase tracking-[0.25em]">Vision & Engagement</span>
-                        <h2 data-i18n="profileTitle" class="font-serif text-3xl sm:text-4xl text-white font-semibold mt-3 mb-6 leading-snug">
+                        <h2 data-i18n="profileTitle" class="font-serif text-2xl sm:text-4xl text-white font-semibold mt-3 mb-6 leading-snug">
                             La rigueur d'une direction de trésorerie dédiée à la pérennité de votre entreprise
                         </h2>
                         <div class="space-y-4 text-slate-300 leading-relaxed text-sm sm:text-base font-light">
@@ -661,12 +770,12 @@
                                 Grâce à une méthodologie 100 % digitale et confidentielle, vous bénéficiez d'une visibilité claire et fiable sur votre trésorerie future pour arbitrer vos décisions en toute sérénité.
                             </p>
                         </div>
-                        <div class="mt-9 pt-7 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+                        <div class="mt-8 sm:mt-9 pt-7 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
                             <div>
                                 <p data-i18n="basedInLabel" class="text-[11px] uppercase tracking-widest text-slate-400">Siège & Opérations</p>
                                 <p data-i18n="basedInValue" class="text-sm font-semibold text-white mt-0.5">Tanger, MAROC — Interventions internationales</p>
                             </div>
-                            <a href="#contact" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gold-400 text-obsidian-950 font-bold text-xs uppercase tracking-wider hover:bg-gold-300 transition">
+                            <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gold-400 text-obsidian-950 font-bold text-xs uppercase tracking-wider hover:bg-gold-300 transition">
                                 <span data-i18n="profileCta">Initier un échange</span>
                                 <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                             </a>
@@ -678,9 +787,9 @@
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="py-24 bg-pearl border-t border-slate-200/80">
+    <section id="faq" class="py-20 sm:py-24 bg-white border-t border-slate-200/80">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-14 reveal">
+            <div class="text-center mb-12 sm:mb-14 reveal">
                 <span data-i18n="faqEyebrow" class="text-gold-600 font-bold text-xs uppercase tracking-[0.25em]">Questions fréquentes</span>
                 <h2 data-i18n="faqTitle" class="font-serif text-3xl sm:text-4xl text-obsidian-950 font-semibold mt-3">
                     Précisions sur notre accompagnement
@@ -688,7 +797,7 @@
             </div>
 
             <div class="space-y-4 reveal">
-                <details class="group bg-white rounded-2xl border border-slate-200/90 p-6">
+                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
                     <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
                         <span data-i18n="faq1Q">Comment se déroule l'accompagnement 100 % en ligne ?</span>
                         <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
@@ -698,7 +807,7 @@
                     </p>
                 </details>
 
-                <details class="group bg-white rounded-2xl border border-slate-200/90 p-6">
+                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
                     <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
                         <span data-i18n="faq2Q">Comment est garantie la confidentialité de nos comptes ?</span>
                         <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
@@ -708,7 +817,7 @@
                     </p>
                 </details>
 
-                <details class="group bg-white rounded-2xl border border-slate-200/90 p-6">
+                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
                     <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
                         <span data-i18n="faq3Q">Travaillez-vous avec nos outils existants (Excel, ERP, TMS) ?</span>
                         <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
@@ -717,15 +826,25 @@
                         Oui. Nous intervenons directement sur vos environnements (Excel avancé, Power BI, SAP, Sage XRT, Kyriba ou relevés bancaires) sans imposer de changement logiciel coûteux.
                     </p>
                 </details>
+
+                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
+                        <span data-i18n="faq4Q">Quel format d'intervention choisir (audit ponctuel ou suivi mensuel) ?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <p data-i18n="faq4A" class="mt-3.5 text-sm text-slate-600 leading-relaxed">
+                        Nous proposons aussi bien des missions ponctuelles (audit bancaire, mise en place d'un modèle de trésorerie) qu'un accompagnement récurrent en temps partagé chaque semaine ou chaque mois.
+                    </p>
+                </details>
             </div>
         </div>
     </section>
 
     <!-- CONTACT & CONSULTATION PRIVÉE -->
-    <section id="contact" class="py-24 bg-obsidian-950 text-white luxury-grid">
+    <section id="contact" class="py-20 sm:py-24 bg-obsidian-950 text-white luxury-grid">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-12">
-                <div class="lg:col-span-5 space-y-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+                <div class="lg:col-span-5 space-y-7 sm:space-y-8">
                     <div>
                         <span data-i18n="contactEyebrow" class="text-gold-400 font-bold text-xs uppercase tracking-[0.25em]">Contact privilégié</span>
                         <h2 data-i18n="contactTitle" class="font-serif text-3xl sm:text-5xl font-semibold mt-3 leading-tight">
@@ -736,9 +855,9 @@
                         </p>
                     </div>
 
-                    <div class="space-y-4">
+                    <div class="space-y-3.5 sm:space-y-4">
                         <div class="flex items-center justify-between gap-3 p-4 rounded-xl bg-white/[0.04] border border-white/10 hover:border-gold-400/50 transition">
-                            <a href="tel:0774146934" class="flex items-center gap-4 min-w-0 flex-1">
+                            <a href="tel:0774146934" class="flex items-center gap-3.5 min-w-0 flex-1">
                                 <div class="w-11 h-11 rounded-lg bg-gold-400/15 text-gold-400 flex items-center justify-center shrink-0">
                                     <i data-lucide="phone" class="w-5 h-5"></i>
                                 </div>
@@ -752,7 +871,7 @@
                             </button>
                         </div>
 
-                        <a href="https://wa.me/212774146934?text=Bonjour%20Ahmed%20EL%20Services%2C%20je%20souhaite%20%C3%A9changer%20au%20sujet%20d'un%20accompagnement%20en%20gestion%20de%20tr%C3%A9sorerie." data-wa-phone="212774146934" data-wa-text="Bonjour Ahmed EL Services, je souhaite échanger au sujet d'un accompagnement en gestion de trésorerie." target="_blank" rel="noopener noreferrer" class="whatsapp-smart-link flex items-center gap-4 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 hover:bg-emerald-500/20 transition">
+                        <a href="https://wa.me/212774146934?text=Bonjour%20Ahmed%20EL%20Services%2C%20je%20souhaite%20%C3%A9changer%20au%20sujet%20d'un%20accompagnement%20en%20gestion%20de%20tr%C3%A9sorerie." data-wa-phone="212774146934" data-wa-text="Bonjour Ahmed EL Services, je souhaite échanger au sujet d'un accompagnement en gestion de trésorerie." target="_blank" rel="noopener noreferrer" class="whatsapp-smart-link flex items-center gap-3.5 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 hover:bg-emerald-500/20 transition">
                             <div class="w-11 h-11 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
                                 <i data-lucide="message-circle" class="w-5 h-5"></i>
                             </div>
@@ -763,7 +882,7 @@
                         </a>
 
                         <div class="flex items-center justify-between gap-3 p-4 rounded-xl bg-white/[0.04] border border-white/10 hover:border-gold-400/50 transition">
-                            <a href="mailto:fakyhiahmad@gmail.com" class="flex items-center gap-4 min-w-0 flex-1">
+                            <a href="mailto:fakyhiahmad@gmail.com" class="flex items-center gap-3.5 min-w-0 flex-1">
                                 <div class="w-11 h-11 rounded-lg bg-gold-400/15 text-gold-400 flex items-center justify-center shrink-0">
                                     <i data-lucide="mail" class="w-5 h-5"></i>
                                 </div>
@@ -780,12 +899,12 @@
                 </div>
 
                 <div class="lg:col-span-7">
-                    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="glass-panel p-8 sm:p-10 rounded-3xl space-y-6">
+                    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="glass-panel p-6 sm:p-10 rounded-3xl space-y-5 sm:space-y-6">
                         <input type="hidden" name="access_key" value="5ac455fa-75d7-4392-8b69-5020603692d8">
                         <input type="hidden" name="subject" value="Nouvelle demande — Ahmed EL Services">
                         <input type="hidden" name="from_name" value="Ahmed EL Services">
 
-                        <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="grid sm:grid-cols-2 gap-5 sm:gap-6">
                             <div>
                                 <label data-i18n="formNameLabel" class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">Nom & Prénom *</label>
                                 <input id="formNameInput" type="text" name="nom_prenom" required placeholder="Votre nom complet" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 text-sm">
@@ -796,7 +915,7 @@
                             </div>
                         </div>
 
-                        <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="grid sm:grid-cols-2 gap-5 sm:gap-6">
                             <div>
                                 <label data-i18n="formEmailLabel" class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">Email professionnel *</label>
                                 <input id="formEmailInput" type="email" name="email" required placeholder="nom@entreprise.com" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 text-sm">
@@ -807,15 +926,26 @@
                             </div>
                         </div>
 
-                        <div>
-                            <label data-i18n="formTopicLabel" class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">Objet de votre demande</label>
-                            <select name="objet" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 border border-white/15 text-white focus:outline-none focus:border-gold-400 text-sm">
-                                <option data-i18n="opt1">Prévisions de trésorerie & Cash-Flow</option>
-                                <option data-i18n="opt2">Optimisation du BFR</option>
-                                <option data-i18n="opt3">Négociation & Audit des frais bancaires</option>
-                                <option data-i18n="opt4">Mission Responsable de Trésorerie externalisée</option>
-                                <option data-i18n="opt5">Autre demande de conseil financier</option>
-                            </select>
+                        <div class="grid sm:grid-cols-2 gap-5 sm:gap-6">
+                            <div>
+                                <label data-i18n="formTopicLabel" class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">Objet de votre demande</label>
+                                <select id="formTopicSelect" name="objet" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 border border-white/15 text-white focus:outline-none focus:border-gold-400 text-sm">
+                                    <option data-i18n="opt1">Prévisions de trésorerie & Cash-Flow</option>
+                                    <option data-i18n="opt2">Optimisation du BFR</option>
+                                    <option data-i18n="opt3">Négociation & Audit des frais bancaires</option>
+                                    <option data-i18n="opt4">Mission Responsable de Trésorerie externalisée</option>
+                                    <option data-i18n="opt5">Autre demande de conseil financier</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label data-i18n="formSlotLabel" class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">Canal & créneau préféré</label>
+                                <select name="creneau_prefere" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 border border-white/15 text-white focus:outline-none focus:border-gold-400 text-sm">
+                                    <option data-i18n="slot1">Appel téléphonique — Matin (09h - 12h)</option>
+                                    <option data-i18n="slot2">Appel téléphonique — Après-midi (14h - 18h)</option>
+                                    <option data-i18n="slot3">Visioconférence (Google Meet / Zoom)</option>
+                                    <option data-i18n="slot4">Échange rapide sur WhatsApp</option>
+                                </select>
+                            </div>
                         </div>
 
                         <div>
@@ -827,7 +957,7 @@
                             Envoyer ma demande confidentielle
                         </button>
 
-                        <p id="formFeedback" class="hidden text-center text-sm font-medium pt-2"></p>
+                        <p id="formFeedback" class="hidden text-center text-sm font-medium pt-1"></p>
                         <p data-i18n="formPrivacy" class="text-xs text-slate-500 text-center">
                             Vos informations restent strictement confidentielles et ne sont jamais partagées.
                         </p>
@@ -839,19 +969,31 @@
 
     <!-- FOOTER -->
     <footer class="bg-obsidian-950 border-t border-white/10 py-10 text-slate-400 text-xs">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-start">
             <p data-i18n-html="footerCopy">© <span class="year-span"></span> Ahmed EL Services | Responsable de Trésorerie. Tous droits réservés.</p>
-            <div class="flex flex-wrap items-center gap-6">
+            <div class="flex flex-wrap items-center justify-center gap-5 sm:gap-6">
                 <a href="#services" data-i18n="navServices" class="hover:text-white transition">Expertises</a>
                 <a href="#simulateur" data-i18n="navSim" class="hover:text-white transition">Simulateur BFR</a>
                 <a href="#methode" data-i18n="footerNda" class="hover:text-white transition">Confidentialité (NDA)</a>
-                <a dir="ltr" href="tel:0774146934" class="text-gold-400 hover:text-gold-300 transition">0774146934</a>
+                <a dir="ltr" href="tel:0774146934" class="text-gold-400 hover:text-gold-300 transition font-semibold">0774146934</a>
             </div>
         </div>
     </footer>
 
+    <!-- BARRE D'ACTION RAPIDE MOBILE (Uniquement sur téléphone) -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-obsidian-950/95 backdrop-blur-xl border-t border-gold-400/25 px-3 py-2.5 flex items-center gap-2.5">
+        <a dir="ltr" href="tel:0774146934" class="flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-white/10 border border-white/15 text-white font-semibold text-xs">
+            <i data-lucide="phone" class="w-4 h-4 text-gold-400"></i>
+            <span data-i18n="mobileCallBtn">Appeler</span>
+        </a>
+        <a href="https://wa.me/212774146934?text=Bonjour%20Ahmed%20EL%20Services%2C%20je%20souhaite%20%C3%A9changer%20au%20sujet%20d'un%20accompagnement%20en%20gestion%20de%20tr%C3%A9sorerie." data-wa-phone="212774146934" data-wa-text="Bonjour Ahmed EL Services, je souhaite échanger au sujet d'un accompagnement en gestion de trésorerie." target="_blank" rel="noopener noreferrer" class="whatsapp-smart-link flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-emerald-500 text-obsidian-950 font-bold text-xs">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>WhatsApp</span>
+        </a>
+    </div>
+
     <!-- Bouton Retour en haut -->
-    <button id="scrollTopBtn" type="button" aria-label="Scroll top" class="hidden fixed bottom-6 end-6 z-40 w-11 h-11 rounded-full bg-gold-400 hover:bg-gold-300 text-obsidian-950 shadow-xl items-center justify-center transition">
+    <button id="scrollTopBtn" type="button" aria-label="Scroll top" class="hidden fixed bottom-20 md:bottom-6 end-4 sm:end-6 z-40 w-11 h-11 rounded-full bg-gold-400 hover:bg-gold-300 text-obsidian-950 shadow-xl items-center justify-center transition">
         <i data-lucide="arrow-up" class="w-5 h-5"></i>
     </button>
 
@@ -860,16 +1002,17 @@
             fr: {
                 dir: 'ltr',
                 langAttr: 'fr',
-                langLabel: 'Langue',
                 pageTitle: 'Ahmed EL Services | Conseil Privé & Direction de Trésorerie',
                 brandRole: 'Responsable de Trésorerie',
                 navServices: 'Expertises',
                 navSim: 'Simulateur BFR',
-                navImpacts: 'Résultats',
+                navCases: 'Études de cas',
+                navCompare: 'Impact',
                 navMethod: 'Protocole',
                 navProfile: 'Cabinet',
                 navFaq: 'FAQ',
                 ctaHeader: 'Consultation privée',
+                mobileCallBtn: 'Appeler',
                 heroBadge: "Conseil Privé & Trésorerie d'Entreprise",
                 heroTitle: 'L\'architecture de votre <span class="text-gold-400 italic font-normal">liquidité</span>, pilotée avec précision.',
                 heroSubtitle: 'Direction de trésorerie externalisée et conseil stratégique à distance. Nous structurons vos prévisions de cash-flow, libérons votre BFR et optimisons vos conditions bancaires sous strict accord de confidentialité.',
@@ -911,30 +1054,50 @@
                 s6Title: 'Direction de Trésorerie Externalisée',
                 s6Desc: "Un pilotage récurrent à temps partagé en ligne pour disposer de l'expertise d'un Responsable de Trésorerie senior en toute flexibilité.",
                 s6Cta: 'Réserver un créneau dédié',
-                simEyebrow: 'Outil interactif',
-                simTitle: 'Estimez le cash immobilisé dans votre cycle client',
-                simSub: "Ajustez votre chiffre d'affaires annuel et le nombre de jours d'encaissement gagnés grâce à une structuration du recouvrement.",
+                simEyebrow: 'Simulateur Exécutif BFR',
+                simTitle: "Calculez le cash immobilisé dans votre cycle d'exploitation",
+                simSub: "Simulez l'impact d'une réduction de vos délais clients (DSO) et d'une meilleure synchronisation fournisseurs (DPO) sur votre liquidité et vos frais financiers.",
                 simCaLabel: "Chiffre d'affaires annuel",
-                simDaysLabel: "Réduction du délai d'encaissement (DSO)",
+                simDaysLabel: "Réduction du délai d'encaissement clients (DSO)",
+                simDpoLabel: 'Optimisation des délais fournisseurs (DPO)',
                 simCurrLabel: "Devise d'affichage :",
                 simResultLabel: 'Trésorerie potentiellement libérée',
-                simResultNote: 'Soit une réserve de liquidité immédiate sans recourir au découvert bancaire ni augmenter votre endettement.',
+                simInterestLabel: 'Économie annuelle estimée sur découvert (~7.5%)',
+                simResultNote: 'Liquide généré en interne sans recourir au crédit bancaire ni alourdir votre bilan.',
                 simCta: 'Analyser mon BFR réel',
+                simWaCta: 'Envoyer cette simulation sur WhatsApp',
                 daysUnit: 'jours',
-                impactsEyebrow: 'Impact opérationnel',
-                impactsTitle: 'Des résultats mesurables dès les premières semaines',
-                i1Tag: 'Prévisibilité',
-                i1Title: 'Zéro tension de liquidité',
-                i1Desc: "Déploiement d'un budget de trésorerie glissant sur 13 semaines pour anticiper les creux et négocier les lignes de financement en amont.",
-                i1Out: 'Livrable : Modèle Cash-Flow & revue hebdomadaire',
-                i2Tag: 'Performance',
-                i2Title: 'Libération de cash interne',
-                i2Desc: "Structuration des relances clients et synchronisation des décaissements fournisseurs pour renforcer l'autonomie financière.",
-                i2Out: 'Livrable : Tableau de bord DSO / DPO',
-                i3Tag: 'Gouvernance',
-                i3Title: 'Maîtrise bancaire & sécurité',
-                i3Desc: 'Audit complet des frais bancaires, contrôle des dates de valeur et sécurisation des validations de virements multi-comptes.',
-                i3Out: "Livrable : Rapport d'audit & charte de contrôle",
+                perYearUnit: '/ an',
+                casesEyebrow: 'Missions & Études de cas',
+                casesTitle: "Exemples concrets d'accompagnement",
+                casesSub: 'Illustrations anonymisées de problématiques résolues pour des dirigeants de PME et groupes multi-activités.',
+                c1Sector: 'Import-Export & Négoce',
+                c1Title: 'Tensions de trésorerie malgré un CA en hausse',
+                c1Desc: "Mise en place d'un prévisionnel glissant à 13 semaines, segmentation des relances clients et renégociation des lignes d'escompte et de change.",
+                c1ResultLabel: 'Résultat clé',
+                c1ResultVal: '+1,4M MAD libérés',
+                c2Sector: 'Industrie & Production',
+                c2Title: 'Audit bancaire & équilibrage multi-comptes',
+                c2Desc: "Contrôle complet des tickets d'agios sur 4 banques, suppression des découverts croisés inutiles et renégociation des commissions de mouvement.",
+                c2ResultLabel: 'Résultat clé',
+                c2ResultVal: 'Économie annuelle directe',
+                c3Sector: 'Services & Distribution',
+                c3Title: 'Direction de trésorerie externalisée',
+                c3Desc: 'Pilotage hebdomadaire à distance, sécurisation des circuits de validation des virements et reporting exécutif mensuel pour la direction.',
+                c3ResultLabel: 'Résultat clé',
+                c3ResultVal: 'Visibilité totale à 90 jours',
+                compEyebrow: 'Transformation',
+                compTitle: 'De la gestion réactive au pilotage stratégique',
+                compWithoutTitle: 'Sans pilotage dédié',
+                compW1: 'Consultation des soldes au jour le jour sans visibilité à 13 semaines',
+                compW2: "Recours fréquent au découvert bancaire coûteux par manque d'anticipation",
+                compW3: 'Frais et commissions bancaires rarement audités ou renégociés',
+                compW4: 'Cash immobilisé dans des factures clients en retard',
+                compWithTitle: 'Avec Ahmed EL Services',
+                compA1: 'Plan de trésorerie glissant à 13 semaines actualisé chaque semaine',
+                compA2: 'Équilibrage intelligent des comptes et réduction des frais financiers',
+                compA3: "Audit bancaire précis et négociation d'égal à égal avec vos banques",
+                compA4: 'Accélération des encaissements (DSO) et gouvernance BFR maîtrisée',
                 methodEyebrow: 'Protocole confidentiel',
                 methodTitle: 'Trois étapes vers une trésorerie maîtrisée',
                 m1Step: 'PHASE 01',
@@ -968,6 +1131,8 @@
                 faq2A: "Un accord de confidentialité (NDA) est signé dès l'ouverture du dossier. Vos données bancaires, prévisions et conditions commerciales restent strictement protégées.",
                 faq3Q: 'Travaillez-vous avec nos outils existants (Excel, ERP, TMS) ?',
                 faq3A: 'Oui. Nous intervenons directement sur vos environnements (Excel avancé, Power BI, SAP, Sage XRT, Kyriba ou relevés bancaires) sans imposer de changement logiciel coûteux.',
+                faq4Q: "Quel format d'intervention choisir (audit ponctuel ou suivi mensuel) ?",
+                faq4A: "Nous proposons aussi bien des missions ponctuelles (audit bancaire, mise en place d'un modèle de trésorerie) qu'un accompagnement récurrent en temps partagé chaque semaine ou chaque mois.",
                 contactEyebrow: 'Contact privilégié',
                 contactTitle: 'Planifions un entretien confidentiel',
                 contactSubtitle: "Un premier échange de 20 minutes par téléphone ou visioconférence pour analyser vos enjeux de liquidité et définir un plan d'action.",
@@ -991,12 +1156,17 @@
                 opt3: 'Négociation & Audit des frais bancaires',
                 opt4: 'Mission Responsable de Trésorerie externalisée',
                 opt5: 'Autre demande de conseil financier',
+                formSlotLabel: 'Canal & créneau préféré',
+                slot1: 'Appel téléphonique — Matin (09h - 12h)',
+                slot2: 'Appel téléphonique — Après-midi (14h - 18h)',
+                slot3: 'Visioconférence (Google Meet / Zoom)',
+                slot4: 'Échange rapide sur WhatsApp',
                 formMsgLabel: 'Votre message *',
                 formMsgPh: 'Décrivez brièvement votre besoin ou vos disponibilités pour un appel...',
                 formSubmit: 'Envoyer ma demande confidentielle',
                 formSending: 'Envoi en cours...',
                 formSuccess: 'Merci ! Votre demande confidentielle a bien été transmise. Vous pouvez aussi appeler directement au 0774146934.',
-                formError: "L'envoi n'a pas pu aboutir. Vérifiez votre clé Web3Forms ou appelez le 0774146934.",
+                formError: "L'envoi n'a pas pu aboutir. Veuillez réessayer ou appeler le 0774146934.",
                 formNetworkError: 'Erreur réseau lors de l’envoi. Vérifiez votre connexion ou appelez le 0774146934.',
                 formPrivacy: 'Vos informations restent strictement confidentielles et ne sont jamais partagées.',
                 footerCopy: '© <span class="year-span"></span> Ahmed EL Services | Responsable de Trésorerie. Tous droits réservés.',
@@ -1005,16 +1175,17 @@
             en: {
                 dir: 'ltr',
                 langAttr: 'en',
-                langLabel: 'Language',
                 pageTitle: 'Ahmed EL Services | Private Treasury Advisory & Cash Management',
                 brandRole: 'Treasury Manager',
                 navServices: 'Expertise',
                 navSim: 'WCR Simulator',
-                navImpacts: 'Outcomes',
+                navCases: 'Case Studies',
+                navCompare: 'Impact',
                 navMethod: 'Protocol',
                 navProfile: 'Practice',
                 navFaq: 'FAQ',
                 ctaHeader: 'Private consultation',
+                mobileCallBtn: 'Call',
                 heroBadge: 'Private Advisory & Corporate Treasury',
                 heroTitle: 'The architecture of your <span class="text-gold-400 italic font-normal">liquidity</span>, steered with precision.',
                 heroSubtitle: 'Fractional treasury leadership and remote strategic advisory. We structure your cash-flow forecasts, unlock working capital, and optimize banking terms under a strict NDA.',
@@ -1056,30 +1227,50 @@
                 s6Title: 'Fractional Treasury Manager',
                 s6Desc: 'Recurring part-time online leadership giving you senior treasury execution with full flexibility.',
                 s6Cta: 'Reserve a dedicated slot',
-                simEyebrow: 'Interactive Tool',
-                simTitle: 'Estimate the cash trapped in your receivables cycle',
-                simSub: 'Adjust your annual revenue and the collection days saved through structured receivables governance.',
+                simEyebrow: 'Executive WCR Simulator',
+                simTitle: 'Calculate the cash trapped in your operating cycle',
+                simSub: 'Simulate how reducing customer collection days (DSO) and aligning supplier terms (DPO) boost liquidity and cut overdraft fees.',
                 simCaLabel: 'Annual Revenue',
-                simDaysLabel: 'Collection Period Reduction (DSO)',
+                simDaysLabel: 'Customer Collection Reduction (DSO)',
+                simDpoLabel: 'Supplier Payment Optimization (DPO)',
                 simCurrLabel: 'Display currency:',
                 simResultLabel: 'Potentially Unlocked Cash',
-                simResultNote: 'Immediate liquidity reserve generated internally without overdrafts or additional debt.',
+                simInterestLabel: 'Estimated annual overdraft savings (~7.5%)',
+                simResultNote: 'Internal liquidity unlocked without overdrafts or additional balance-sheet debt.',
                 simCta: 'Analyze my actual WCR',
+                simWaCta: 'Send this simulation via WhatsApp',
                 daysUnit: 'days',
-                impactsEyebrow: 'Operational Impact',
-                impactsTitle: 'Measurable results within the first weeks',
-                i1Tag: 'Predictability',
-                i1Title: 'Zero liquidity surprises',
-                i1Desc: 'Rolling 13-week cash budget to spot dips early and negotiate financing facilities proactively.',
-                i1Out: 'Deliverable: Cash-Flow model & weekly review',
-                i2Tag: 'Performance',
-                i2Title: 'Internal cash release',
-                i2Desc: 'Structured AR follow-ups and aligned AP schedules to strengthen self-financing capacity.',
-                i2Out: 'Deliverable: DSO / DPO executive dashboard',
-                i3Tag: 'Governance',
-                i3Title: 'Banking control & security',
-                i3Desc: 'Comprehensive audit of bank fees, value dates, and multi-account payment approval rules.',
-                i3Out: 'Deliverable: Audit report & control charter',
+                perYearUnit: '/ yr',
+                casesEyebrow: 'Engagements & Case Studies',
+                casesTitle: 'Real-world treasury transformations',
+                casesSub: 'Anonymized illustrations of liquidity challenges resolved for SMEs and multi-entity groups.',
+                c1Sector: 'Import-Export & Trading',
+                c1Title: 'Cash strain despite strong revenue growth',
+                c1Desc: 'Deployed a rolling 13-week forecast, segmented AR follow-ups, and renegotiated discounting and FX credit lines.',
+                c1ResultLabel: 'Key outcome',
+                c1ResultVal: '+1.4M MAD unlocked',
+                c2Sector: 'Industry & Manufacturing',
+                c2Title: 'Banking fee audit & multi-bank balancing',
+                c2Desc: 'Full audit of interest scales across 4 banks, elimination of cross-overdrafts, and transaction fee renegotiation.',
+                c2ResultLabel: 'Key outcome',
+                c2ResultVal: 'Direct annual savings',
+                c3Sector: 'Services & Distribution',
+                c3Title: 'Fractional treasury leadership',
+                c3Desc: 'Weekly remote steering, dual-control wire payment security, and monthly executive board reporting.',
+                c3ResultLabel: 'Key outcome',
+                c3ResultVal: 'Full 90-day visibility',
+                compEyebrow: 'Transformation',
+                compTitle: 'From reactive tracking to strategic steering',
+                compWithoutTitle: 'Without dedicated steering',
+                compW1: 'Checking daily bank balances with no 13-week visibility',
+                compW2: 'Frequent costly overdraft usage due to lack of forecasting',
+                compW3: 'Bank fees and interest scales rarely audited or renegotiated',
+                compW4: 'Cash trapped in overdue customer receivables',
+                compWithTitle: 'With Ahmed EL Services',
+                compA1: 'Rolling 13-week cash-flow forecast updated every week',
+                compA2: 'Smart multi-account balancing and lower financing costs',
+                compA3: 'Detailed banking audit and peer-level bank negotiations',
+                compA4: 'Faster receivables (DSO) and disciplined WCR governance',
                 methodEyebrow: 'Confidential Protocol',
                 methodTitle: 'Three phases toward mastered liquidity',
                 m1Step: 'PHASE 01',
@@ -1113,6 +1304,8 @@
                 faq2A: 'A Non-Disclosure Agreement (NDA) is signed at the outset. Your banking figures, forecasts, and commercial terms remain strictly confidential.',
                 faq3Q: 'Do you work with our existing tools (Excel, ERP, TMS)?',
                 faq3A: 'Yes. We work directly on your current stack (Advanced Excel, Power BI, SAP, Sage XRT, Kyriba, or bank statements) without requiring costly software changes.',
+                faq4Q: 'Which engagement model should we choose (one-off audit or monthly steering)?',
+                faq4A: 'We offer both targeted projects (banking fee audit, 13-week cash model setup) and ongoing fractional treasury leadership on a weekly or monthly basis.',
                 contactEyebrow: 'Privileged Contact',
                 contactTitle: 'Schedule a confidential briefing',
                 contactSubtitle: 'An initial 20-minute call by phone or video to assess your liquidity priorities and outline an action plan.',
@@ -1136,12 +1329,17 @@
                 opt3: 'Banking Negotiations & Fee Audit',
                 opt4: 'Fractional Treasury Manager',
                 opt5: 'Other financial advisory inquiry',
+                formSlotLabel: 'Preferred channel & slot',
+                slot1: 'Phone call — Morning (09:00 - 12:00)',
+                slot2: 'Phone call — Afternoon (14:00 - 18:00)',
+                slot3: 'Video call (Google Meet / Zoom)',
+                slot4: 'Quick WhatsApp chat',
                 formMsgLabel: 'Your message *',
                 formMsgPh: 'Briefly describe your needs or availability for a call...',
                 formSubmit: 'Send confidential request',
                 formSending: 'Sending...',
                 formSuccess: 'Thank you! Your confidential inquiry has been sent. You can also call directly at 0774146934.',
-                formError: 'Could not send your message. Please check your Web3Forms key or call 0774146934.',
+                formError: 'Could not send your message. Please try again or call 0774146934.',
                 formNetworkError: 'Network error while sending. Please check your connection or call 0774146934.',
                 formPrivacy: 'Your information remains strictly confidential and is never shared.',
                 footerCopy: '© <span class="year-span"></span> Ahmed EL Services | Treasury Manager. All rights reserved.',
@@ -1150,16 +1348,17 @@
             ary: {
                 dir: 'rtl',
                 langAttr: 'ar',
-                langLabel: 'اللغة',
                 pageTitle: 'Ahmed EL Services | الاستشارة الخاصة وتدبير الخزينة',
                 brandRole: 'مسؤول الخزينة',
                 navServices: 'الخبرات',
                 navSim: 'محاكي BFR',
-                navImpacts: 'النتائج',
+                navCases: 'دراسات حالة',
+                navCompare: 'الأثر',
                 navMethod: 'المنهجية',
                 navProfile: 'المكتب',
                 navFaq: 'الأسئلة',
                 ctaHeader: 'استشارة خاصة',
+                mobileCallBtn: 'اتصل الآن',
                 heroBadge: 'استشارة خاصة وتدبير خزينة المقاولات',
                 heroTitle: 'هندسة <span class="text-gold-400 italic font-normal">السيولة</span> ديالك، مضبوطة بدقة عالية.',
                 heroSubtitle: 'تدبير الخزينة عن بعد ومواكبة استراتيجية لأصحاب الشركات: كنقادّو توقعات الكاش فلو، كنحررو السيولة من BFR وكنحسّنو الشروط البنكية تحت اتفاق سرية صارم.',
@@ -1201,30 +1400,50 @@
                 s6Title: 'تدبير الخزينة بالدوام الجزئي عن بعد',
                 s6Desc: 'مواكبة دورية عن بعد باش تستافد من خبرة مسؤول خزينة متمرس بكل مرونة.',
                 s6Cta: 'احجز موعداً خاصاً',
-                simEyebrow: 'أداة تفاعلية',
-                simTitle: 'قدّر شحال ديال الكاش محبوس فـ مستحقات الزبناء',
-                simSub: 'حرّك رقم المعاملات السنوي وعدد الأيام اللي تقدر تربحها فـ الاستخلاص بتنظيم المتابعة.',
+                simEyebrow: 'محاكي BFR التنفيذي',
+                simTitle: 'احسب شحال ديال الكاش محبوس فـ دورة الاستغلال',
+                simSub: 'جرّب تأثير تقليص أيام استخلاص الزبناء (DSO) وتنظيم آجال المزودين (DPO) على السيولة وتوفير فوائد البنك.',
                 simCaLabel: 'رقم المعاملات السنوي',
-                simDaysLabel: 'تقليص مدة الاستخلاص (DSO)',
+                simDaysLabel: 'تقليص مدة استخلاص الزبناء (DSO)',
+                simDpoLabel: 'تحسين آجال أداء المزودين (DPO)',
                 simCurrLabel: 'العملة :',
                 simResultLabel: 'السيولة الممكن تحريرها',
-                simResultNote: 'احتياطي سيولة فوري من داخل الشركة بلا ما تحتاج كريدي أو مكشوف بنكي إضافي.',
+                simInterestLabel: 'التوفير السنوي المقدر من فوائد المكشوف (~7.5%)',
+                simResultNote: 'سيولة داخلية بلا ما تحتاج كريدي أو مكشوف بنكي إضافي.',
                 simCta: 'حلّل BFR الحقيقي ديالي',
+                simWaCta: 'صيفط هاد المحاكاة فـ واتساب',
                 daysUnit: 'يوم',
-                impactsEyebrow: 'الأثر العملي',
-                impactsTitle: 'نتائج ملموسة من الأسابيع الأولى',
-                i1Tag: 'الاستباقية',
-                i1Title: 'بلا مفاجآت فـ السيولة',
-                i1Desc: 'تفعيل ميزانية خزينة على 13 أسبوع باش تبان الفترات الصعيبة قبل وقتها وتتدبر التمويلات مسبقاً.',
-                i1Out: 'المخرج: نموذج Cash-Flow ومراجعة أسبوعية',
-                i2Tag: 'الأداء',
-                i2Title: 'تحرير الكاش الداخلي',
-                i2Desc: 'تنظيم متابعة الزبناء ومزامنة أداءات المزودين لتقوية التمويل الذاتي للمقاولة.',
-                i2Out: 'المخرج: لوحة مؤشرات DSO / DPO',
-                i3Tag: 'الحكامة',
-                i3Title: 'ضبط الأبناك والأمان المالي',
-                i3Desc: 'تدقيق شامل للمصاريف البنكية، مراقبة تواريخ القيمة وتأمين مساطر التحويل.',
-                i3Out: 'المخرج: تقرير التدقيق وميثاق المراقبة',
+                perYearUnit: '/ سنة',
+                casesEyebrow: 'مهام ودراسات حالة',
+                casesTitle: 'أمثلة واقعية من المواكبة المالية',
+                casesSub: 'نماذج بدون ذكر الأسماء لمشاكل سيولة تم حلها لفائدة مقاولات ومجموعات متعددة الأنشطة.',
+                c1Sector: 'الاستيراد والتصدير والتجارة',
+                c1Title: 'ضغط السيولة رغم ارتفاع رقم المعاملات',
+                c1Desc: 'إعداد توقعات خزينة لـ 13 أسبوع، تنظيم متابعة الزبناء وإعادة التفاوض على خطوط الخصم والصرف.',
+                c1ResultLabel: 'النتيجة الرئيسية',
+                c1ResultVal: '+1.4M MAD محررة',
+                c2Sector: 'الصناعة والإنتاج',
+                c2Title: 'تدقيق بنكي وتوازن الحسابات',
+                c2Desc: 'مراقبة شاملة لفوائد 4 أبناك، إنهاء المكشوفات المتقاطعة وتخفيض عمولات الحركة البنكية.',
+                c2ResultLabel: 'النتيجة الرئيسية',
+                c2ResultVal: 'توفير سنوي مباشر',
+                c3Sector: 'الخدمات والتوزيع',
+                c3Title: 'إدارة خزينة بالدوام الجزئي عن بعد',
+                c3Desc: 'تتبع أسبوعي عن بعد، تأمين مساطر التحويل وتقارير شهرية واضحة للإدارة العامة.',
+                c3ResultLabel: 'النتيجة الرئيسية',
+                c3ResultVal: 'رؤية كاملة لـ 90 يوم',
+                compEyebrow: 'التحول المالي',
+                compTitle: 'من التسيير اليومي إلى القيادة الاستراتيجية',
+                compWithoutTitle: 'بلا قيادة مخصصة للخزينة',
+                compW1: 'مراقبة الرصيد نهار بنهار بلا رؤية واضحة لـ 13 أسبوع',
+                compW2: 'اللجوء المتكرر للمكشوف البنكي المكلف بسبب غياب التوقع',
+                compW3: 'مصاريف وعمولات بنكية نادراً ما كتدقق أو كيتعاود التفاوض عليها',
+                compW4: 'كاش محبوس فـ فواتير زبناء متأخرة',
+                compWithTitle: 'مع Ahmed EL Services',
+                compA1: 'مخطط خزينة لـ 13 أسبوع كيتحدث كل أسبوع بدقة',
+                compA2: 'توازن ذكي بين الحسابات وتقليص المصاريف البنكية',
+                compA3: 'تدقيق بنكي دقيق وتفاوض قوي مع الأبناك',
+                compA4: 'تسريع الاستخلاص (DSO) وضبط كامل لـ BFR',
                 methodEyebrow: 'بروتوكول سري',
                 methodTitle: 'ثلاث مراحل نحو خزينة مضبوطة',
                 m1Step: 'المرحلة 01',
@@ -1258,6 +1477,8 @@
                 faq2A: 'كيتم توقيع اتفاق سرية (NDA) من بداية الملف. أرقامك البنكية وتوقعاتك وشروطك التجارية كتبقى محمية بالكامل.',
                 faq3Q: 'واش كتخدمو بالأدوات اللي عندنا (Excel، ERP، TMS)؟',
                 faq3A: 'إيه، كنخدمو مباشرة على أنظمتك الحالية (Excel متقدم، Power BI، SAP، Sage XRT، Kyriba أو الكشوفات البنكية) بلا ما نفرضو تغيير برامج مكلفة.',
+                faq4Q: 'شنو الصيغة المناسبة (تدقيق محدد أو تتبع شهري)؟',
+                faq4A: 'كنوفرو مهام محددة (تدقيق بنكي، إعداد نموذج خزينة لـ 13 أسبوع) وكذلك مواكبة مستمرة بالدوام الجزئي أسبوعياً أو شهرياً.',
                 contactEyebrow: 'تواصل خاص',
                 contactTitle: 'نبرمجو لقاء سري لمناقشة وضعيتك',
                 contactSubtitle: 'أول مكالمة ديال 20 دقيقة بالهاتف أو عن بعد لتحليل أولويات السيولة ووضع خطة عمل واضحة.',
@@ -1281,12 +1502,17 @@
                 opt3: 'التفاوض وتدقيق المصاريف البنكية',
                 opt4: 'مهمة مسؤول خزينة بالدوام الجزئي',
                 opt5: 'طلب استشارة مالية أخرى',
+                formSlotLabel: 'طريقة وتوقيت التواصل المفضل',
+                slot1: 'مكالمة هاتفية — الصباح (09h - 12h)',
+                slot2: 'مكالمة هاتفية — المساء (14h - 18h)',
+                slot3: 'اجتماع مرئي (Google Meet / Zoom)',
+                slot4: 'تواصل سريع عبر واتساب',
                 formMsgLabel: 'رسالتك *',
                 formMsgPh: 'اشرح باختصار حاجتك أو الأوقات المناسبة لمكالمة...',
                 formSubmit: 'إرسال الطلب السري',
                 formSending: 'جاري الإرسال...',
                 formSuccess: 'شكراً! تم إرسال طلبك السري بنجاح. يمكنك أيضاً الاتصال مباشرة على 0774146934.',
-                formError: 'تعذر إرسال الطلب. تأكد من مفتاح Web3Forms أو اتصل على 0774146934.',
+                formError: 'تعذر إرسال الطلب. حاول مرة أخرى أو اتصل على 0774146934.',
                 formNetworkError: 'خطأ في الشبكة أثناء الإرسال. تحقق من الاتصال أو اتصل على 0774146934.',
                 formPrivacy: 'معلوماتك كتبقى سرية تماماً وما كتشاركش مع أي طرف.',
                 footerCopy: '© <span class="year-span"></span> Ahmed EL Services | مسؤول الخزينة. جميع الحقوق محفوظة.',
@@ -1328,22 +1554,32 @@
             });
         }
 
-        document.addEventListener('click', (e) => {
-            const waLink = e.target.closest('.whatsapp-smart-link');
-            if (!waLink) return;
-            const phone = waLink.getAttribute('data-wa-phone') || '212774146934';
-            const text = waLink.getAttribute('data-wa-text') || '';
-            const appUrl = `whatsapp://send?phone=${String(phone).replace(/\D/g, '')}&text=${encodeURIComponent(text)}`;
-            const webUrl = `https://wa.me/${String(phone).replace(/\D/g, '')}?text=${encodeURIComponent(text)}`;
+        function openWhatsappSmart(phone, text) {
+            const cleanPhone = String(phone || '212774146934').replace(/\D/g, '');
+            const encodedText = encodeURIComponent(text || '');
+            const appUrl = `whatsapp://send?phone=${cleanPhone}&text=${encodedText}`;
+            const webUrl = `https://wa.me/${cleanPhone}?text=${encodedText}`;
 
             if (isMobileDevice()) {
-                e.preventDefault();
                 window.location.href = appUrl;
                 setTimeout(() => {
                     if (!document.hidden) {
                         window.open(webUrl, '_blank', 'noopener,noreferrer');
                     }
                 }, 1200);
+            } else {
+                window.open(webUrl, '_blank', 'noopener,noreferrer');
+            }
+        }
+
+        document.addEventListener('click', (e) => {
+            const waLink = e.target.closest('.whatsapp-smart-link');
+            if (!waLink) return;
+            const phone = waLink.getAttribute('data-wa-phone') || '212774146934';
+            const text = waLink.getAttribute('data-wa-text') || '';
+            if (isMobileDevice()) {
+                e.preventDefault();
+                openWhatsappSmart(phone, text);
             }
         });
 
@@ -1354,15 +1590,32 @@
             return `${formatted} MAD`;
         }
 
-        function updateSimulator() {
+        function getSimulationSummary() {
             const ca = Number(document.getElementById('caRange').value);
-            const days = Number(document.getElementById('daysRange').value);
-            const dict = translations[currentLang] || translations.fr;
-            const unlocked = (ca * days) / 365;
-            document.getElementById('caValue').textContent = formatMoney(ca, currentCurrency);
-            document.getElementById('daysValue').textContent = `${days} ${dict.daysUnit}`;
-            document.getElementById('cashUnlocked').textContent = formatMoney(unlocked, currentCurrency);
+            const dsoDays = Number(document.getElementById('daysRange').value);
+            const dpoDays = Number(document.getElementById('dpoRange').value);
+            const unlockedDso = (ca * dsoDays) / 365;
+            const unlockedDpo = (ca * 0.65 * dpoDays) / 365;
+            const totalUnlocked = unlockedDso + unlockedDpo;
+            const interestSaved = totalUnlocked * 0.075;
+            return { ca, dsoDays, dpoDays, totalUnlocked, interestSaved };
         }
+
+        function updateSimulator() {
+            const dict = translations[currentLang] || translations.fr;
+            const { ca, dsoDays, dpoDays, totalUnlocked, interestSaved } = getSimulationSummary();
+            document.getElementById('caValue').textContent = formatMoney(ca, currentCurrency);
+            document.getElementById('daysValue').textContent = `${dsoDays} ${dict.daysUnit}`;
+            document.getElementById('dpoValue').textContent = `${dpoDays} ${dict.daysUnit}`;
+            document.getElementById('cashUnlocked').textContent = formatMoney(totalUnlocked, currentCurrency);
+            document.getElementById('interestSaved').textContent = `${formatMoney(interestSaved, currentCurrency)} ${dict.perYearUnit}`;
+        }
+
+        document.getElementById('sendSimWhatsappBtn').addEventListener('click', () => {
+            const { ca, dsoDays, dpoDays, totalUnlocked } = getSimulationSummary();
+            const msg = `Bonjour Ahmed EL Services, j'ai effectué une simulation BFR sur votre site :\n- CA annuel : ${formatMoney(ca, currentCurrency)}\n- Réduction DSO : ${dsoDays} jours\n- Optimisation DPO : ${dpoDays} jours\n- Trésorerie libérable estimée : ${formatMoney(totalUnlocked, currentCurrency)}\nJe souhaite échanger pour un diagnostic.`;
+            openWhatsappSmart('212774146934', msg);
+        });
 
         function applyLanguage(lang) {
             const dict = translations[lang] || translations.fr;
@@ -1407,6 +1660,7 @@
 
         document.getElementById('caRange').addEventListener('input', updateSimulator);
         document.getElementById('daysRange').addEventListener('input', updateSimulator);
+        document.getElementById('dpoRange').addEventListener('input', updateSimulator);
 
         document.querySelectorAll('.curr-btn').forEach((btn) => {
             btn.addEventListener('click', () => {
@@ -1414,12 +1668,28 @@
                 document.querySelectorAll('.curr-btn').forEach((b) => {
                     const active = b.getAttribute('data-curr') === currentCurrency;
                     b.className = active
-                        ? 'curr-btn px-3 py-1 rounded bg-gold-400 text-obsidian-950 font-bold'
-                        : 'curr-btn px-3 py-1 rounded text-slate-300 hover:text-white';
+                        ? 'curr-btn px-3 py-1.5 rounded-lg bg-gold-400 text-obsidian-950 font-bold'
+                        : 'curr-btn px-3 py-1.5 rounded-lg text-slate-300 hover:text-white';
                 });
                 updateSimulator();
             });
         });
+
+        // Halo doré discret sur desktop
+        const heroSection = document.getElementById('heroSection');
+        const heroSpotlight = document.getElementById('heroSpotlight');
+        if (heroSection && heroSpotlight) {
+            heroSection.addEventListener('mousemove', (e) => {
+                const rect = heroSection.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                heroSpotlight.style.opacity = '1';
+                heroSpotlight.style.background = `radial-gradient(600px circle at ${x}px ${y}px, rgba(212, 175, 55, 0.08), transparent 45%)`;
+            });
+            heroSection.addEventListener('mouseleave', () => {
+                heroSpotlight.style.opacity = '0';
+            });
+        }
 
         // Menu mobile
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
@@ -1475,7 +1745,7 @@
 
         document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
 
-        // Copier
+        // Copier téléphone / email
         document.querySelectorAll('.copy-btn').forEach((btn) => {
             btn.addEventListener('click', async () => {
                 const dict = translations[currentLang] || translations.fr;
@@ -1508,15 +1778,15 @@
                     headers: { 'Accept': 'application/json' }
                 });
                 if (response.ok) {
-                    feedback.className = 'text-center text-sm text-emerald-400 font-medium pt-2';
+                    feedback.className = 'text-center text-sm text-emerald-400 font-medium pt-1';
                     feedback.textContent = dict.formSuccess;
                     this.reset();
                 } else {
-                    feedback.className = 'text-center text-sm text-amber-400 font-medium pt-2';
+                    feedback.className = 'text-center text-sm text-amber-400 font-medium pt-1';
                     feedback.textContent = dict.formError;
                 }
             } catch (_) {
-                feedback.className = 'text-center text-sm text-amber-400 font-medium pt-2';
+                feedback.className = 'text-center text-sm text-amber-400 font-medium pt-1';
                 feedback.textContent = dict.formNetworkError;
             } finally {
                 submitBtn.disabled = false;
