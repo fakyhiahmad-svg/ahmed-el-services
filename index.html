@@ -483,7 +483,7 @@
                                 <span id="caValue" dir="ltr" class="font-serif text-xl sm:text-2xl text-gold-400 font-bold">15 000 000 MAD</span>
                             </div>
                             <input id="caRange" type="range" min="1000000" max="120000000" step="1000000" value="15000000" class="w-full">
-                            <div dir="ltr" class="flex justify-between text-[11px] text-slate-500 mt-1.5">
+                            <div class="flex justify-between text-[11px] text-slate-500 mt-1.5">
                                 <span>1M</span>
                                 <span>60M</span>
                                 <span>120M</span>
@@ -497,7 +497,7 @@
                                 <span id="daysValue" class="font-serif text-xl sm:text-2xl text-white font-bold">10 jours</span>
                             </div>
                             <input id="daysRange" type="range" min="0" max="45" step="1" value="10" class="w-full">
-                            <div dir="ltr" class="flex justify-between text-[11px] text-slate-500 mt-1.5">
+                            <div class="flex justify-between text-[11px] text-slate-500 mt-1.5">
                                 <span>0</span>
                                 <span>20</span>
                                 <span>45</span>
@@ -511,7 +511,7 @@
                                 <span id="dpoValue" class="font-serif text-xl sm:text-2xl text-white font-bold">5 jours</span>
                             </div>
                             <input id="dpoRange" type="range" min="0" max="30" step="1" value="5" class="w-full">
-                            <div dir="ltr" class="flex justify-between text-[11px] text-slate-500 mt-1.5">
+                            <div class="flex justify-between text-[11px] text-slate-500 mt-1.5">
                                 <span>0</span>
                                 <span>15</span>
                                 <span>30</span>
@@ -786,60 +786,6 @@
         </div>
     </section>
 
-    <!-- FAQ -->
-    <section id="faq" class="py-20 sm:py-24 bg-white border-t border-slate-200/80">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12 sm:mb-14 reveal">
-                <span data-i18n="faqEyebrow" class="text-gold-600 font-bold text-xs uppercase tracking-[0.25em]">Questions fréquentes</span>
-                <h2 data-i18n="faqTitle" class="font-serif text-3xl sm:text-4xl text-obsidian-950 font-semibold mt-3">
-                    Précisions sur notre accompagnement
-                </h2>
-            </div>
-
-            <div class="space-y-4 reveal">
-                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
-                    <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
-                        <span data-i18n="faq1Q">Comment se déroule l'accompagnement 100 % en ligne ?</span>
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
-                    </summary>
-                    <p data-i18n="faq1A" class="mt-3.5 text-sm text-slate-600 leading-relaxed">
-                        Les comités de trésorerie, revues de prévisions et présentations de tableaux de bord s'organisent par visioconférence, téléphone ou WhatsApp selon votre agenda, avec des livrables structurés et exploitables immédiatement.
-                    </p>
-                </details>
-
-                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
-                    <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
-                        <span data-i18n="faq2Q">Comment est garantie la confidentialité de nos comptes ?</span>
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
-                    </summary>
-                    <p data-i18n="faq2A" class="mt-3.5 text-sm text-slate-600 leading-relaxed">
-                        Un accord de confidentialité (NDA) est signé dès l'ouverture du dossier. Vos données bancaires, prévisions et conditions commerciales restent strictement protégées.
-                    </p>
-                </details>
-
-                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
-                    <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
-                        <span data-i18n="faq3Q">Travaillez-vous avec nos outils existants (Excel, ERP, TMS) ?</span>
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
-                    </summary>
-                    <p data-i18n="faq3A" class="mt-3.5 text-sm text-slate-600 leading-relaxed">
-                        Oui. Nous intervenons directement sur vos environnements (Excel avancé, Power BI, SAP, Sage XRT, Kyriba ou relevés bancaires) sans imposer de changement logiciel coûteux.
-                    </p>
-                </details>
-
-                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
-                    <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
-                        <span data-i18n="faq4Q">Quel format d'intervention choisir (audit ponctuel ou suivi mensuel) ?</span>
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
-                    </summary>
-                    <p data-i18n="faq4A" class="mt-3.5 text-sm text-slate-600 leading-relaxed">
-                        Nous proposons aussi bien des missions ponctuelles (audit bancaire, mise en place d'un modèle de trésorerie) qu'un accompagnement récurrent en temps partagé chaque semaine ou chaque mois.
-                    </p>
-                </details>
-            </div>
-        </div>
-    </section>
-
     <!-- CONTACT & CONSULTATION PRIVÉE -->
     <section id="contact" class="py-20 sm:py-24 bg-obsidian-950 text-white luxury-grid">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -967,6 +913,60 @@
         </div>
     </section>
 
+    <!-- FAQ (DERNIÈRE SECTION DE LA PAGE) -->
+    <section id="faq" class="py-20 sm:py-24 bg-white border-t border-slate-200/80">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 sm:mb-14 reveal">
+                <span data-i18n="faqEyebrow" class="text-gold-600 font-bold text-xs uppercase tracking-[0.25em]">Questions fréquentes</span>
+                <h2 data-i18n="faqTitle" class="font-serif text-3xl sm:text-4xl text-obsidian-950 font-semibold mt-3">
+                    Précisions sur notre accompagnement
+                </h2>
+            </div>
+
+            <div class="space-y-4 reveal">
+                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
+                        <span data-i18n="faq1Q">Comment se déroule l'accompagnement 100 % en ligne ?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <p data-i18n="faq1A" class="mt-3.5 text-sm text-slate-600 leading-relaxed">
+                        Les comités de trésorerie, revues de prévisions et présentations de tableaux de bord s'organisent par visioconférence, téléphone ou WhatsApp selon votre agenda, avec des livrables structurés et exploitables immédiatement.
+                    </p>
+                </details>
+
+                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
+                        <span data-i18n="faq2Q">Comment est garantie la confidentialité de nos comptes ?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <p data-i18n="faq2A" class="mt-3.5 text-sm text-slate-600 leading-relaxed">
+                        Un accord de confidentialité (NDA) est signé dès l'ouverture du dossier. Vos données bancaires, prévisions et conditions commerciales restent strictement protégées.
+                    </p>
+                </details>
+
+                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
+                        <span data-i18n="faq3Q">Travaillez-vous avec nos outils existants (Excel, ERP, TMS) ?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <p data-i18n="faq3A" class="mt-3.5 text-sm text-slate-600 leading-relaxed">
+                        Oui. Nous intervenons directement sur vos environnements (Excel avancé, Power BI, SAP, Sage XRT, Kyriba ou relevés bancaires) sans imposer de changement logiciel coûteux.
+                    </p>
+                </details>
+
+                <details class="group bg-pearl rounded-2xl border border-slate-200/90 p-5 sm:p-6">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-obsidian-950 text-sm sm:text-base">
+                        <span data-i18n="faq4Q">Quel format d'intervention choisir (audit ponctuel ou suivi mensuel) ?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-gold-600 shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <p data-i18n="faq4A" class="mt-3.5 text-sm text-slate-600 leading-relaxed">
+                        Nous proposons aussi bien des missions ponctuelles (audit bancaire, mise en place d'un modèle de trésorerie) qu'un accompagnement récurrent en temps partagé chaque semaine ou chaque mois.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
     <!-- FOOTER -->
     <footer class="bg-obsidian-950 border-t border-white/10 py-10 text-slate-400 text-xs">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-start">
@@ -1067,6 +1067,7 @@
                 simCta: 'Analyser mon BFR réel',
                 simWaCta: 'Envoyer cette simulation sur WhatsApp',
                 daysUnit: 'jours',
+                daysPluralUnit: 'jours',
                 perYearUnit: '/ an',
                 casesEyebrow: 'Missions & Études de cas',
                 casesTitle: "Exemples concrets d'accompagnement",
@@ -1240,6 +1241,7 @@
                 simCta: 'Analyze my actual WCR',
                 simWaCta: 'Send this simulation via WhatsApp',
                 daysUnit: 'days',
+                daysPluralUnit: 'days',
                 perYearUnit: '/ yr',
                 casesEyebrow: 'Engagements & Case Studies',
                 casesTitle: 'Real-world treasury transformations',
@@ -1348,173 +1350,174 @@
             ary: {
                 dir: 'rtl',
                 langAttr: 'ar',
-                pageTitle: 'Ahmed EL Services | الاستشارة الخاصة وتدبير الخزينة',
+                pageTitle: 'Ahmed EL Services | استشارة خاصة وتدبير خزينة الشركات',
                 brandRole: 'مسؤول الخزينة',
-                navServices: 'الخبرات',
+                navServices: 'الخدمات',
                 navSim: 'محاكي BFR',
-                navCases: 'دراسات حالة',
-                navCompare: 'الأثر',
-                navMethod: 'المنهجية',
-                navProfile: 'المكتب',
+                navCases: 'أمثلة واقعية',
+                navCompare: 'الفرق',
+                navMethod: 'الطريقة',
+                navProfile: 'شكون حنا',
                 navFaq: 'الأسئلة',
                 ctaHeader: 'استشارة خاصة',
-                mobileCallBtn: 'اتصل الآن',
-                heroBadge: 'استشارة خاصة وتدبير خزينة المقاولات',
-                heroTitle: 'هندسة <span class="text-gold-400 italic font-normal">السيولة</span> ديالك، مضبوطة بدقة عالية.',
-                heroSubtitle: 'تدبير الخزينة عن بعد ومواكبة استراتيجية لأصحاب الشركات: كنقادّو توقعات الكاش فلو، كنحررو السيولة من BFR وكنحسّنو الشروط البنكية تحت اتفاق سرية صارم.',
-                ctaHeroPrimary: 'اطلب تشخيصاً',
+                mobileCallBtn: 'عيّط دابا',
+                heroBadge: 'استشارة خاصة وتسيير خزينة الشركات',
+                heroTitle: 'تنظيم <span class="text-gold-400 italic font-normal">السيولة</span> ديال شركتك، مضبوط بدقة عالية.',
+                heroSubtitle: 'تسيير الخزينة عن بعد ومواكبة لأصحاب الشركات: كنقادّو توقعات الكاش فلو، كنحررو الفلوس المحبوسة فـ BFR وكنحسّنو الشروط البنكية مع عقد سرية تام.',
+                ctaHeroPrimary: 'طلب تشخيص',
                 ctaWhatsapp: 'تواصل مباشر واتساب',
-                stat1: 'سنة ديال الخبرة',
-                stat2: 'تحت اتفاق NDA',
+                stat1: 'عام ديال الخبرة',
+                stat2: 'بعقد سرية NDA',
                 stat3: 'سرعة الجواب',
-                execLabel: 'القيادة والاستشارة',
-                chartTitle: 'رؤية الكاش فلو (13 أسبوع)',
+                execLabel: 'التسيير والاستشارة',
+                chartTitle: 'رؤية الكاش فلو (13 سيمانة)',
                 locKey: 'المقر',
-                locVal: 'طنجة، المغرب (دولي)',
-                toolsKey: 'الأنظمة',
+                locVal: 'طنجة، المغرب (وحتى خارج المغرب)',
+                toolsKey: 'البرامج',
                 directKey: 'الهاتف المباشر',
-                cardSimCta: 'احسب السيولة اللي تقدر تحررها',
-                servicesEyebrow: 'محاور التدخل',
-                servicesTitle: 'حكامة مالية مفصلة على قياس شركتك',
-                servicesSubtitle: 'كل مهمة مصممة باش تعطيك رؤية واضحة وفورية على السيولة وتأمّن نمو المقاولة.',
+                cardSimCta: 'احسب شحال ديال الكاش تقدر تحرّر',
+                servicesEyebrow: 'الخدمات ديالنا',
+                servicesTitle: 'تسيير مالي مفصّل على قياس شركتك',
+                servicesSubtitle: 'كل خدمة مصممة باش تعطيك رؤية واضحة من نهار اللول على الفلوس اللي داخلة والخارجة وتحمي نمو الشركة.',
                 s1Title: 'توقعات السيولة وCash-Flow',
-                s1Desc: 'نمذجة التدفقات الأسبوعية والشهرية على 13 أسبوع باش تسبق كل حاجة للسيولة بدقة.',
-                s1B1: 'لوحات قيادة تفاعلية',
-                s1B2: 'تحليل الفوارق بين التوقع والواقع',
-                s2Title: 'الهندسة والتدقيق البنكي',
-                s2Desc: 'مراقبة سلالم الفوائد، إعادة التفاوض على العمولات، وهيكلة خطوط التمويل قصيرة المدى.',
-                s2B1: 'تقليص المصاريف البنكية',
+                s1Desc: 'كنقادّو جدول التوقعات ديال كل سيمانة وكل شهر على 13 سيمانة باش تعرف شنو خاصك من قبل بلا مفاجآت.',
+                s1B1: 'طابلوات واضحة وساهلة للقراية',
+                s1B2: 'مقارنة دايماً بين التوقع والواقع',
+                s2Title: 'التدقيق والتفاوض مع الأبناك',
+                s2Desc: 'كنراقبو الفوائد والعمولات البنكية، كنعاودو التفاوض عليهم، وكنوازنو الحسابات بين الأبناك باش تنقص المصاريف.',
+                s2B1: 'تنقص مصاريف وفوائد البنك',
                 s2B2: 'توازن السيولة بين الأبناك',
-                s3Title: 'تحسين صندوق التداول (BFR)',
-                s3Desc: 'تسريع استخلاص مستحقات الزبناء (DSO)، تنظيم آجال المزودين (DPO) وتحرير الكاش الداخلي.',
-                s3B1: 'حكامة وتتبع الاستخلاص',
-                s3B2: 'تشخيص دورة التحويل لكاش',
-                s4Title: 'المراقبة الداخلية والمخاطر',
-                s4Desc: 'تأمين مساطر الأداء، الوقاية من احتيال التحويلات وتغطية مخاطر الصرف الدولي.',
-                s4B1: 'مصادقة مزدوجة آمنة',
-                s4B2: 'تدبير متعدد العملات',
-                s5Title: 'التقارير التنفيذية ومؤشرات KPIs',
-                s5Desc: 'خلاصات مالية من مستوى الإدارة العامة لتوجيه قرارات الاستثمار وطمأنة الشركاء.',
-                s5B1: 'الوضعية الصافية اليومية',
-                s5B2: 'اختبارات الضغط المالي',
-                s6Title: 'تدبير الخزينة بالدوام الجزئي عن بعد',
-                s6Desc: 'مواكبة دورية عن بعد باش تستافد من خبرة مسؤول خزينة متمرس بكل مرونة.',
-                s6Cta: 'احجز موعداً خاصاً',
-                simEyebrow: 'محاكي BFR التنفيذي',
-                simTitle: 'احسب شحال ديال الكاش محبوس فـ دورة الاستغلال',
-                simSub: 'جرّب تأثير تقليص أيام استخلاص الزبناء (DSO) وتنظيم آجال المزودين (DPO) على السيولة وتوفير فوائد البنك.',
-                simCaLabel: 'رقم المعاملات السنوي',
-                simDaysLabel: 'تقليص مدة استخلاص الزبناء (DSO)',
-                simDpoLabel: 'تحسين آجال أداء المزودين (DPO)',
+                s3Title: 'تحسين الفلوس اللي كدور (BFR)',
+                s3Desc: 'كنسرّعو خلاص الكليان (DSO)، كنظمو آجال خلاص الفورنيسور (DPO) وكنخرّجو الكاش المحبوس داخل الشركة.',
+                s3B1: 'تنظيم وتتبع خلاص الكليان',
+                s3B2: 'تشخيص دورة الفلوس فـ الشركة',
+                s4Title: 'المراقبة والحماية من المخاطر',
+                s4Desc: 'كنأمّنو مساطر الأداء والتحويلات البنكية باش نتفاداو الأخطاء أو الاحتيال، وكنغطّيو مخاطر الصرف (العملة).',
+                s4B1: 'مصادقة مزدوجة قبل أي تحويل',
+                s4B2: 'تسيير الحسابات بالعملات الأجنبية',
+                s5Title: 'تقارير واضحة لأصحاب القرار (KPIs)',
+                s5Desc: 'ملخصات مالية دقيقة كتعاون المسيرين ياخدو قرارات الاستثمار بثقة وكتعطي صورة قوية قدام الأبناك والشركاء.',
+                s5B1: 'الوضعية الصافية ديال الكاش كل نهار',
+                s5B2: 'اختبارات السيناريوهات المالية',
+                s6Title: 'مسؤول خزينة عن بعد (بالوقت الجزئي)',
+                s6Desc: 'مواكبة منتظمة عن بعد كل سيمانة أو كل شهر باش تستافد من خبرة مسؤول خزينة محترف بلا ما تزيد عليك مصاريف التوظيف.',
+                s6Cta: 'احجز موعد خاص',
+                simEyebrow: 'محاكي BFR',
+                simTitle: 'احسب شحال ديال الكاش محبوس فـ دورة الخدمة ديالك',
+                simSub: 'جرّب هنا شحال تقدر تربح ديال السيولة وتوفّر من فوائد المكشوف إلا نقصتي أيام خلاص الكليان (DSO) ونظّمتي خلاص الفورنيسور (DPO).',
+                simCaLabel: 'رقم المعاملات السنوي (CA)',
+                simDaysLabel: 'تنقص مدة خلاص الكليان (DSO)',
+                simDpoLabel: 'تطوّل آجال خلاص الفورنيسور (DPO)',
                 simCurrLabel: 'العملة :',
-                simResultLabel: 'السيولة الممكن تحريرها',
+                simResultLabel: 'السيولة اللي تقدر تحرّرها',
                 simInterestLabel: 'التوفير السنوي المقدر من فوائد المكشوف (~7.5%)',
-                simResultNote: 'سيولة داخلية بلا ما تحتاج كريدي أو مكشوف بنكي إضافي.',
+                simResultNote: 'فلوس ديالك كتخرّجها من داخل الشركة بلا كريدي وبلا مكشوف بنكي.',
                 simCta: 'حلّل BFR الحقيقي ديالي',
-                simWaCta: 'صيفط هاد المحاكاة فـ واتساب',
+                simWaCta: 'صيفط هاد الحساب فـ واتساب',
                 daysUnit: 'يوم',
-                perYearUnit: '/ سنة',
-                casesEyebrow: 'مهام ودراسات حالة',
-                casesTitle: 'أمثلة واقعية من المواكبة المالية',
-                casesSub: 'نماذج بدون ذكر الأسماء لمشاكل سيولة تم حلها لفائدة مقاولات ومجموعات متعددة الأنشطة.',
+                daysPluralUnit: 'أيام',
+                perYearUnit: '/ عام',
+                casesEyebrow: 'أمثلة واقعية',
+                casesTitle: 'حالات حقيقية عاونّا فيها شركات',
+                casesSub: 'أمثلة بلا ذكر الأسماء لمشاكل سيولة حلّيناها مع مقاولات وشركات فـ قطاعات مختلفة.',
                 c1Sector: 'الاستيراد والتصدير والتجارة',
-                c1Title: 'ضغط السيولة رغم ارتفاع رقم المعاملات',
-                c1Desc: 'إعداد توقعات خزينة لـ 13 أسبوع، تنظيم متابعة الزبناء وإعادة التفاوض على خطوط الخصم والصرف.',
-                c1ResultLabel: 'النتيجة الرئيسية',
-                c1ResultVal: '+1.4M MAD محررة',
+                c1Title: 'ضغط فـ السيولة وخا المبيعات طالعة',
+                c1Desc: 'درنا برنامج توقعات لـ 13 سيمانة، نظّمنا متابعة خلاص الكليان وعاودنا التفاوض على خطوط الخصم والصرف.',
+                c1ResultLabel: 'النتيجة',
+                c1ResultVal: '+1.4M MAD تحرّرات',
                 c2Sector: 'الصناعة والإنتاج',
-                c2Title: 'تدقيق بنكي وتوازن الحسابات',
-                c2Desc: 'مراقبة شاملة لفوائد 4 أبناك، إنهاء المكشوفات المتقاطعة وتخفيض عمولات الحركة البنكية.',
-                c2ResultLabel: 'النتيجة الرئيسية',
+                c2Title: 'تدقيق بنكي وتوازن بين 4 أبناك',
+                c2Desc: 'راجعنا كاع فوائد وعمولات 4 أبناك، حيّدنا المكشوفات اللي بلا فايدة ونقصنا مصاريف التحويلات.',
+                c2ResultLabel: 'النتيجة',
                 c2ResultVal: 'توفير سنوي مباشر',
                 c3Sector: 'الخدمات والتوزيع',
-                c3Title: 'إدارة خزينة بالدوام الجزئي عن بعد',
-                c3Desc: 'تتبع أسبوعي عن بعد، تأمين مساطر التحويل وتقارير شهرية واضحة للإدارة العامة.',
-                c3ResultLabel: 'النتيجة الرئيسية',
-                c3ResultVal: 'رؤية كاملة لـ 90 يوم',
-                compEyebrow: 'التحول المالي',
-                compTitle: 'من التسيير اليومي إلى القيادة الاستراتيجية',
-                compWithoutTitle: 'بلا قيادة مخصصة للخزينة',
-                compW1: 'مراقبة الرصيد نهار بنهار بلا رؤية واضحة لـ 13 أسبوع',
-                compW2: 'اللجوء المتكرر للمكشوف البنكي المكلف بسبب غياب التوقع',
-                compW3: 'مصاريف وعمولات بنكية نادراً ما كتدقق أو كيتعاود التفاوض عليها',
-                compW4: 'كاش محبوس فـ فواتير زبناء متأخرة',
+                c3Title: 'تسيير الخزينة عن بعد',
+                c3Desc: 'تتبع أسبوعي عن بعد، تأمين مساطر التحويلات وتقارير شهرية واضحة للإدارة.',
+                c3ResultLabel: 'النتيجة',
+                c3ResultVal: 'رؤية واضحة لـ 90 يوم',
+                compEyebrow: 'الفرق واضح',
+                compTitle: 'من التسيير العشوائي لتسيير مضبوط',
+                compWithoutTitle: 'بلا مسؤول خزينة مخصص',
+                compW1: 'كتشوف الرصيد نهار بنهار بلا ما تعرف شنو جاي فـ 13 سيمانة الجاية',
+                compW2: 'كتطيح بزاف فـ المكشوف البنكي الغالي حيت ما كاينش توقع مسبق',
+                compW3: 'الفوائد والعمولات البنكية ما كتراجعش وما كيتعاودش فيها التفاوض',
+                compW4: 'الفلوس محبوسة فـ فواتير الكليان اللي معطّلين فـ الخلاص',
                 compWithTitle: 'مع Ahmed EL Services',
-                compA1: 'مخطط خزينة لـ 13 أسبوع كيتحدث كل أسبوع بدقة',
-                compA2: 'توازن ذكي بين الحسابات وتقليص المصاريف البنكية',
-                compA3: 'تدقيق بنكي دقيق وتفاوض قوي مع الأبناك',
-                compA4: 'تسريع الاستخلاص (DSO) وضبط كامل لـ BFR',
-                methodEyebrow: 'بروتوكول سري',
-                methodTitle: 'ثلاث مراحل نحو خزينة مضبوطة',
+                compA1: 'مخطط خزينة لـ 13 سيمانة كيتحيّن كل سيمانة بدقة',
+                compA2: 'توازن ذكي بين الحسابات وتقليص مصاريف وفوائد البنك',
+                compA3: 'تدقيق بنكي مضبوط وتفاوض قوي مع الأبناك',
+                compA4: 'تسريع خلاص الكليان (DSO) وضبط كامل لـ BFR',
+                methodEyebrow: 'طريقة الخدمة',
+                methodTitle: 'ثلاث مراحل باش تضبط خزينة شركتك',
                 m1Step: 'المرحلة 01',
-                m1Title: 'التشخيص واتفاق NDA',
-                m1Desc: 'لقاء سري لفهم التدفقات المالية مع توقيع اتفاق عدم الإفصاح قبل مشاركة أي معطيات.',
+                m1Title: 'التشخيص وعقد السرية NDA',
+                m1Desc: 'لقاء سري باش نفهمو وضعيتك المالية، وكنسنيو عقد سرية (NDA) قبل ما تشارك معانا أي رقم.',
                 m2Step: 'المرحلة 02',
-                m2Title: 'الهندسة والأدوات',
-                m2Desc: 'إعداد نماذج التوقعات، تدقيق الشروط البنكية ووضع مؤشرات السيولة الأساسية.',
+                m2Title: 'التنظيم والأدوات',
+                m2Desc: 'كنقادّو ليك طابلوات التوقعات، كنراجعو الشروط البنكية وكنحطّو مؤشرات السيولة الأساسية.',
                 m3Step: 'المرحلة 03',
-                m3Title: 'القيادة المستمرة',
-                m3Desc: 'لجان خزينة منتظمة عن بعد مع الإدارة لتحديث المسار وتأمين كل قرار مالي.',
+                m3Title: 'المواكبة المستمرة',
+                m3Desc: 'اجتماعات منتظمة عن بعد مع الإدارة باش نحيّنو الأرقام ونأمّنو كل قرار مالي.',
                 badgeOnline: '● متاح عن بعد',
                 expDuration: '12 عام',
-                profileCardExp: 'خبرة فـ إدارة وتدبير خزينة الشركات والعلاقات البنكية',
-                boxNdaTitle: 'NDA صارم',
-                boxNdaDesc: 'حماية المعطيات',
+                profileCardExp: 'ديال الخبرة فـ تسيير خزينة الشركات والعلاقات مع الأبناك',
+                boxNdaTitle: 'عقد سرية NDA',
+                boxNdaDesc: 'حماية تامة للمعطيات',
                 boxRemoteTitle: '100% عن بعد',
-                boxRemoteDesc: 'المغرب والدولي',
+                boxRemoteDesc: 'المغرب وخارج المغرب',
                 profileEyebrow: 'الرؤية والالتزام',
-                profileTitle: 'صرامة إدارة الخزينة فـ خدمة استمرارية ونمو مقاولتك',
-                profileP1: 'بخبرة <strong class="text-white font-semibold">12 عام</strong> كـ<strong class="text-white font-semibold">مسؤول الخزينة</strong>، كيواكب <strong class="text-white font-semibold">Ahmed EL Services</strong> المسيرين فـ ضبط السيولة اليومية، التفاوض البنكي وتأمين التدفقات المالية.',
-                profileP2: 'بفضل منهجية رقمية وسرية 100%، كتحصل على رؤية واضحة وموثوقة على خزينتك المستقبلية باش تاخد قراراتك بكل ثقة.',
-                basedInLabel: 'المقر والعمليات',
-                basedInValue: 'طنجة، المغرب — مواكبة دولية عن بعد',
-                profileCta: 'ابدأ التواصل',
-                faqEyebrow: 'الأسئلة الشائعة',
-                faqTitle: 'توضيحات حول المواكبة ديالنا',
+                profileTitle: 'صرامة تسيير الخزينة فـ خدمة استقرار ونمو شركتك',
+                profileP1: 'بخبرة <strong class="text-white font-semibold">12 عام</strong> كـ<strong class="text-white font-semibold">مسؤول الخزينة</strong>، كيواكب <strong class="text-white font-semibold">Ahmed EL Services</strong> أصحاب الشركات فـ ضبط السيولة اليومية، التفاوض مع الأبناك وتأمين التدفقات المالية.',
+                profileP2: 'بفضل طريقة خدمة رقمية وسرية 100%، كتولي عندك رؤية واضحة وموثوقة على خزينة شركتك المستقبلية باش تاخد قراراتك وانت مرتاح.',
+                basedInLabel: 'المقر والخدمة',
+                basedInValue: 'طنجة، المغرب — مواكبة عن بعد فـ المغرب والخارج',
+                profileCta: 'تواصل معانا دابا',
+                faqEyebrow: 'الأسئلة المتكررة',
+                faqTitle: 'توضيحات على طريقة الخدمة ديالنا',
                 faq1Q: 'كيفاش كتدوز المواكبة 100% عن بعد؟',
-                faq1A: 'لجان الخزينة، مراجعة التوقعات وعرض لوحات القيادة كيكونو عبر مكالمة مرئية، هاتف أو واتساب حسب وقتك، مع مخرجات جاهزة للاستعمال الفوري.',
-                faq2Q: 'كيفاش كتضمنو سرية الحسابات والمعطيات؟',
-                faq2A: 'كيتم توقيع اتفاق سرية (NDA) من بداية الملف. أرقامك البنكية وتوقعاتك وشروطك التجارية كتبقى محمية بالكامل.',
-                faq3Q: 'واش كتخدمو بالأدوات اللي عندنا (Excel، ERP، TMS)؟',
-                faq3A: 'إيه، كنخدمو مباشرة على أنظمتك الحالية (Excel متقدم، Power BI، SAP، Sage XRT، Kyriba أو الكشوفات البنكية) بلا ما نفرضو تغيير برامج مكلفة.',
-                faq4Q: 'شنو الصيغة المناسبة (تدقيق محدد أو تتبع شهري)؟',
-                faq4A: 'كنوفرو مهام محددة (تدقيق بنكي، إعداد نموذج خزينة لـ 13 أسبوع) وكذلك مواكبة مستمرة بالدوام الجزئي أسبوعياً أو شهرياً.',
-                contactEyebrow: 'تواصل خاص',
-                contactTitle: 'نبرمجو لقاء سري لمناقشة وضعيتك',
-                contactSubtitle: 'أول مكالمة ديال 20 دقيقة بالهاتف أو عن بعد لتحليل أولويات السيولة ووضع خطة عمل واضحة.',
+                faq1A: 'الاجتماعات، مراجعة التوقعات وعرض الطابلوات كيكونو عبر مكالمة فيديو، هاتف أو واتساب على حساب وقتك، مع ملفات واضحة وجاهزة للاستعمال مباشرة.',
+                faq2Q: 'كيفاش كتضمنو سرية الحسابات والأرقام ديالنا؟',
+                faq2A: 'كنسنيو عقد سرية (NDA) من النهار اللول. كاع الأرقام البنكية، التوقعات والمعطيات التجارية ديالك كتبقى محمية بالكامل.',
+                faq3Q: 'واش كتخدمو بالبرامج اللي عندنا (Excel، ERP، TMS)؟',
+                faq3A: 'إيه، كنخدمو مباشرة على الأدوات اللي عندك دابا (Excel متقدم، Power BI، SAP، Sage XRT، Kyriba أو الكشوفات البنكية) بلا ما نكلفوك تشري برامج جديدة.',
+                faq4Q: 'شنو اللي حسن ليا: تدقيق مرة وحدة ولا تتبع شهري؟',
+                faq4A: 'عندنا بجوج: تقدر تطلب مهمة محددة (بحال تدقيق بنكي أو إعداد جدول خزينة لـ 13 سيمانة)، وتقدر تختار مواكبة مستمرة كل سيمانة أو كل شهر.',
+                contactEyebrow: 'تواصل مباشر',
+                contactTitle: 'نحددو لقاء سري نناقشو فيه وضعيتك',
+                contactSubtitle: 'أول مكالمة ديال 20 دقيقة فـ الهاتف أو فيديو باش نشوفو أولويات السيولة عندك ونحطّو خطة عمل واضحة.',
                 phoneLabel: 'الخط المباشر',
                 copyBtn: 'نسخ',
-                copiedBtn: 'تم النسخ',
-                whatsappLabel: 'مراسلة مباشرة',
-                whatsappCta: 'تواصل عبر واتساب',
-                emailLabel: 'البريد المهني',
+                copiedBtn: 'تنسخ',
+                whatsappLabel: 'رسالة مباشرة',
+                whatsappCta: 'هضر معانا فـ واتساب',
+                emailLabel: 'الإيميل المهني',
                 formNameLabel: 'الاسم الكامل *',
-                formNamePh: 'اكتب اسمك الكامل',
-                formCompanyLabel: 'المقاولة',
-                formCompanyPh: 'اسم الشركة',
-                formEmailLabel: 'البريد الإلكتروني المهني *',
+                formNamePh: 'كتب اسمك الكامل',
+                formCompanyLabel: 'اسم الشركة',
+                formCompanyPh: 'اسم المقاولة ديالك',
+                formEmailLabel: 'الإيميل المهني *',
                 formEmailPh: 'name@company.com',
-                formPhoneLabel: 'الهاتف *',
+                formPhoneLabel: 'رقم الهاتف *',
                 formPhonePh: '06 00 00 00 00',
                 formTopicLabel: 'موضوع الطلب',
                 opt1: 'توقعات الخزينة وCash-Flow',
-                opt2: 'تحسين صندوق التداول (BFR)',
+                opt2: 'تحسين الفلوس اللي كدور (BFR)',
                 opt3: 'التفاوض وتدقيق المصاريف البنكية',
-                opt4: 'مهمة مسؤول خزينة بالدوام الجزئي',
+                opt4: 'مواكبة مسؤول خزينة عن بعد',
                 opt5: 'طلب استشارة مالية أخرى',
-                formSlotLabel: 'طريقة وتوقيت التواصل المفضل',
+                formSlotLabel: 'طريقة والوقت اللي يناسبك',
                 slot1: 'مكالمة هاتفية — الصباح (09h - 12h)',
-                slot2: 'مكالمة هاتفية — المساء (14h - 18h)',
-                slot3: 'اجتماع مرئي (Google Meet / Zoom)',
-                slot4: 'تواصل سريع عبر واتساب',
-                formMsgLabel: 'رسالتك *',
-                formMsgPh: 'اشرح باختصار حاجتك أو الأوقات المناسبة لمكالمة...',
-                formSubmit: 'إرسال الطلب السري',
-                formSending: 'جاري الإرسال...',
-                formSuccess: 'شكراً! تم إرسال طلبك السري بنجاح. يمكنك أيضاً الاتصال مباشرة على 0774146934.',
-                formError: 'تعذر إرسال الطلب. حاول مرة أخرى أو اتصل على 0774146934.',
-                formNetworkError: 'خطأ في الشبكة أثناء الإرسال. تحقق من الاتصال أو اتصل على 0774146934.',
-                formPrivacy: 'معلوماتك كتبقى سرية تماماً وما كتشاركش مع أي طرف.',
+                slot2: 'مكالمة هاتفية — العشية (14h - 18h)',
+                slot3: 'اجتماع فيديو (Google Meet / Zoom)',
+                slot4: 'تواصل سريع فـ واتساب',
+                formMsgLabel: 'الرسالة ديالك *',
+                formMsgPh: 'شرح باختصار شنو محتاج أو الوقت اللي يناسبك نعيّطو ليك...',
+                formSubmit: 'صيفط الطلب السري ديالي',
+                formSending: 'كيتصيفط دابا...',
+                formSuccess: 'شكراً! الطلب السري ديالك وصل بنجاح. تقدر حتى تعيّط مباشرة على 0774146934.',
+                formError: 'وقع مشكل فـ الإرسال. عاود جرّب ولا عيّط على 0774146934.',
+                formNetworkError: 'كاين مشكل فـ الأنترنت. تأكد من الكونيكسيون ولا عيّط على 0774146934.',
+                formPrivacy: 'المعلومات ديالك كتبقى سرية تماماً وما كتشاركش مع حتى شي واحد.',
                 footerCopy: '© <span class="year-span"></span> Ahmed EL Services | مسؤول الخزينة. جميع الحقوق محفوظة.',
                 footerNda: 'السرية (NDA)'
             }
@@ -1590,6 +1593,13 @@
             return `${formatted} MAD`;
         }
 
+        function formatDaysUnit(days, dict) {
+            if (currentLang === 'ary' && days >= 3 && days <= 10) {
+                return dict.daysPluralUnit || 'أيام';
+            }
+            return dict.daysUnit;
+        }
+
         function getSimulationSummary() {
             const ca = Number(document.getElementById('caRange').value);
             const dsoDays = Number(document.getElementById('daysRange').value);
@@ -1605,8 +1615,8 @@
             const dict = translations[currentLang] || translations.fr;
             const { ca, dsoDays, dpoDays, totalUnlocked, interestSaved } = getSimulationSummary();
             document.getElementById('caValue').textContent = formatMoney(ca, currentCurrency);
-            document.getElementById('daysValue').textContent = `${dsoDays} ${dict.daysUnit}`;
-            document.getElementById('dpoValue').textContent = `${dpoDays} ${dict.daysUnit}`;
+            document.getElementById('daysValue').textContent = `${dsoDays} ${formatDaysUnit(dsoDays, dict)}`;
+            document.getElementById('dpoValue').textContent = `${dpoDays} ${formatDaysUnit(dpoDays, dict)}`;
             document.getElementById('cashUnlocked').textContent = formatMoney(totalUnlocked, currentCurrency);
             document.getElementById('interestSaved').textContent = `${formatMoney(interestSaved, currentCurrency)} ${dict.perYearUnit}`;
         }
